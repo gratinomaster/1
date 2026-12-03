@@ -11281,16 +11281,24 @@ https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 https://d3r7ms2cd6ecbc.cloudfront.net/out/v1/302f9e67d0524c55a01f2aece2e77872/index.m3u8
 #EXTINF:-1 tvg-id="USCapitol.us" tvg-name="US Capitol Cam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/500px-United_States_Capitol_-_west_front.jpg" group-title="NEWS WORLD",CAPITOLIO EUA (AO VIVO)
 https://www-senate-gov-media-srs.akamaized.net/hls/live/2036784/capcam/capcam/master.m3u8?DVR
-#EXTINF:-1 tvg-id="Pentagon.us" tvg-name="Pentagon / DoD News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg/500px-The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg" group-title="NEWS WORLD",PENTAGONO (DOD NEWS)
+#EXTINF:-1 tvg-id="Pentagon.us" tvg-name="Pentagon / Department of War News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg/500px-The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg" group-title="NEWS WORLD",PENTAGONO (DEPARTMENT OF WAR NEWS)
 https://do7ujvb4kwqvb.cloudfront.net/out/v1/434726d616804d87ae523d226d2b6afd/index.m3u8
-#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://iptv-epg.org/images/UzSaPnQDACUI6Zdh1Epl3ZTQqi5K3kIE_NlRkiFEjhBn9LC_MQYf6Vf5xkxCRIrHJmB0rtBG9i_Ye3sI_jqsVkYjj7eeyFBJEvky1Wu-SbsV" group-title="NEWS WORLD",ABC NEWS LIVE
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="NEWS WORLD",ABC NEWS LIVE
 https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
+#EXTINF:-1 tvg-id="CBS.News.National.Stream.us2" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/500px-CBS_News_247_logo.svg.png" group-title="NEWS WORLD",CBS NEWS 24/7
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNow.us" tvg-name="NBC News Now" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/NBC_News_Now_2023_%28Alt%29.svg/500px-NBC_News_Now_2023_%28Alt%29.svg.png" group-title="NEWS WORLD",NBC NEWS NOW
+https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="Rede.Vida.br" tvg-logo="https://redevida.com.br/wp-content/uploads/2024/07/logo-redevida.png.webp" group-title="REDE VIDA",Rede Vida
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
-#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI - Big Brother (Portugal)
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality - Big Brother (Portugal)
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Azteca Uno -1h" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno -1h (México, TDT 1.1) - La Granja VIP 2
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 3) - Big Brother All Stars
+https://video-auth8.iol.pt/live_tvi/live_tvi/playlist.m3u8
+#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars 24h
+https://video-auth5.iol.pt/live_tvi_direct/live_tvi_direct/playlist.m3u8
+#EXTINF:-1 tvg-id="Canale.5.it" tvg-name="Canale 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/500px-Canale_5_-_2018_logo.svg.png" group-title="REALITY",Canale 5 (Itália, DTT 5) - Grande Fratello VIP 9
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gran Hermano Uruguay 24/7" tvg-logo="https://raw.githubusercontent.com/gratinomaster/JCTV/main/assets/gran-hermano-uruguay.jpg" group-title="REALITY",Gran Hermano Uruguay 24/7 (Antel TV)
 https://183.giatvcdn.com/giatv/ssh101/minitv/playlist.m3u8
 #EXTINF:-1 tvg-id="[CXB10].CANAL.10.uy" tvg-name="Canal 10 Uruguay" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_np0rr7qb_zGRxwTYJXxFGXeVAoGKrlPj8s4SUyJwsRLA=s176-c-k-c0x00ffffff-no-rj" group-title="URUGUAY - TV Aberta",Canal 10 Uruguay (TDT 10.1) - Gran Hermano 24h
@@ -20789,5 +20797,5 @@ https://archive.org/download/wheel-of-fortune-season-44-episode-8422-october-13-
 https://archive.org/download/wheel-of-fortune-season-44-episode-8421-october-12-2026-columbus-day/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238421%20%28October%2012%2C%202026%2C%20Columbus%20Day%29.mp4
 #EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/wheel-of-fortune-season-44-episode-8420-october-9-2026",Wheel of Fortune Episode #8420 (October 9, 2026)
 https://archive.org/download/wheel-of-fortune-season-44-episode-8420-october-9-2026/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238420%20%28October%209%2C%202026%29.mp4
-#EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/img-3884_202610",ETERNALLY YOURS - Joe vs. Joe/The Tannenbaum Company/Cannonball Entertainment/CBS Studios (2026)
-https://archive.org/download/img-3884_202610/ScreenRecording_10-14-2026%2006-14-40_1.mov
+#EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/wheel-of-fortune-season-44-episode-8419-october-8-2026",Wheel of Fortune Episode #8419 (October 8, 2026)
+https://archive.org/download/wheel-of-fortune-season-44-episode-8419-october-8-2026/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238419%20%28October%208%2C%202026%29.mp4
