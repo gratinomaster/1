@@ -11020,6 +11020,8 @@ http://
 https://live-tf1-hls-ssai.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxODUuMzEuNDEuODUiLCJjbWNkIjoiIiwiZXhwIjoxNzcwNDE3ODYzLCJnaWQiOiIyOThjYWE1YmVlZWE0MWYwYWZlYmI1NTBkOGEyOGY0OCIsImlhdCI6MTc3MDQwMzQ2MywiaXNzIjoiZGVsaXZlcnkiLCJtYXhiIjowLCJzdGVtIjoiL291dC92MS8yYTVlZjJhNGNlNGE0MTIwOWUwYTg4MTA3NGQxNTkzMi90ZjEtY21hZiIsInN1YiI6IjI5OGNhYTViZWVlYTQxZjBhZmViYjU1MGQ4YTI4ZjQ4In0.jpE7FM8WyJqDRCx3aHuidVpyOJFHhVHKzP_ymYmxwT0/out/v1/2a5ef2a4ce4a41209e0a881074d15932/tf1-cmaf/index.m3u8
 #EXTINF:-1,T2
 https://live-tf1-hls-ssai.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxODUuMzEuNDEuODUiLCJjbWNkIjoiIiwiZXhwIjoxNzcwNDE3ODYzLCJnaWQiOiIyOThjYWE1YmVlZWE0MWYwYWZlYmI1NTBkOGEyOGY0OCIsImlhdCI6MTc3MDQwMzQ2MywiaXNzIjoiZGVsaXZlcnkiLCJtYXhiIjowLCJzdGVtIjoiL291dC92MS8yYTVlZjJhNGNlNGE0MTIwOWUwYTg4MTA3NGQxNTkzMi90ZjEtY21hZiIsInN1YiI6IjI5OGNhYTViZWVlYTQxZjBhZmViYjU1MGQ4YTI4ZjQ4In0.jpE7FM8WyJqDRCx3aHuidVpyOJFHhVHKzP_ymYmxwT0/out/v1/2a5ef2a4ce4a41209e0a881074d15932/tf1-cmaf/index_1.m3u8
+#EXTINF:-1 group-title="NEWS WORLD" tvg-chno="400" tvg-id="Al.Jazeera.HD.ae" tvg-name="Al Jazeera Arabic" tvg-logo="https://www.aljazeera.net/images/logo_aja.png",Al Jazeera Arabic
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="430" tvg-id="BBC.Arabic.ae" tvg-name="BBC Arabic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/bbc-arabic-int.png",BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="440" tvg-id="France.24.Arabic.ae" tvg-name="France 24 Arabic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png",France 24 Arabic
@@ -11176,6 +11178,8 @@ http://45.170.130.224:8000/play/a025/index.m3u8
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://nhk4.mov3.co/hls/nhk.m3u8
+#EXTINF:-1 tvg-id="NHK東京・教育_jp" tvg-name="NHK Eテレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE1-021-400x400.png" group-title="JAPÃO",NHK Eテレ
+http://103.255.250.188:5002/gd02.m3u8?channel=zhongying&gid=gd02&token=guoziyun
 #EXTINF:-1 tvg-id="日本テレビ_jp" tvg-name="日本テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE2-041-400x400.png" group-title="JAPÃO",日本テレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://ntv5.mov3.co/hls/ntv.m3u8
@@ -11191,6 +11195,8 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTINF:-1 tvg-id="フジテレビ_jp" tvg-name="フジテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE4-081-400x400.png" group-title="JAPÃO",フジテレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="rch_92" tvg-name="TOKYO MX チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/108_mx_002.png" group-title="JAPÃO",TOKYO MX チャンネル
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
 #EXTINF:-1 tvg-id="NHK大阪・総合_jp" tvg-name="NHK大阪総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D70-011-400x400.png" group-title="JAPÃO",NHK大阪総合
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx06&isp=10&bind=0&uin=159413&playseek=0
 #EXTINF:-1 tvg-id="サンテレビ_jp" tvg-name="サンテレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7D56-031-400x400.png" group-title="JAPÃO",サンテレビ
@@ -11205,29 +11211,31 @@ http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx05&isp=10&b
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx03&isp=10&bind=0&uin=159413&playseek=0
 #EXTINF:-1 tvg-id="読売テレビ_jp" tvg-name="読売テレビ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FD5-101-400x400.png" group-title="JAPÃO",読売テレビ
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gx04&isp=10&bind=0&uin=159413&playseek=0
+#EXTINF:-1 tvg-id="NHK・BS_jp" tvg-name="NHK BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png" group-title="JAPÃO",NHK BS
+http://103.255.250.188:5002/bs11.m3u8?channel=zhongying&gid=bs11&token=guoziyun
 #EXTINF:-1 tvg-id="BS日テレ_jp" tvg-name="BS日テレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-141-400x400.png" group-title="JAPÃO",BS日テレ
-http://14.241.72.93:9394/stream/44.m3u8
+http://103.255.250.188:5002/bs02.m3u8?channel=zhongying&gid=bs02&token=guoziyun
 #EXTINF:-1 tvg-id="BS朝日_jp" tvg-name="BS朝日" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-151-400x400.png" group-title="JAPÃO",BS朝日
-http://14.241.72.93:9394/stream/35.m3u8
+http://103.255.250.188:5002/bs03.m3u8?channel=zhongying&gid=bs03&token=guoziyun
 #EXTINF:-1 tvg-id="BSテレ東_jp" tvg-name="BSテレ東" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-171-400x400.png" group-title="JAPÃO",BSテレ東
-http://14.241.72.93:9394/stream/37.m3u8
+http://103.255.250.188:5002/bs05.m3u8?channel=zhongying&gid=bs05&token=guoziyun
 #EXTINF:-1 tvg-id="BSフジ_jp" tvg-name="BSフジ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-181-400x400.png" group-title="JAPÃO",BSフジ
-http://14.241.72.93:9394/stream/38.m3u8
+http://103.255.250.188:5002/bs06.m3u8?channel=zhongying&gid=bs06&token=guoziyun
 #EXTINF:-1 tvg-id="WOWOWプライム_jp" tvg-name="WOWOWプライム" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-191-400x400.png" group-title="JAPÃO",WOWOWプライム
-http://14.241.72.93:9394/stream/39.m3u8
+http://103.255.250.188:5002/bs12.m3u8?channel=zhongying&gid=bs12&token=guoziyun
 #EXTINF:-1 tvg-id="WOWOWライブ_jp" tvg-name="WOWOWライブ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-192-400x400.png" group-title="JAPÃO",WOWOWライブ
-http://14.241.72.93:9394/stream/40.m3u8
-#EXTINF:-1 tvg-id="J-COM-BS_jp" tvg-name="J-COM BS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/JCOM_BS_2.png/revision/latest/scale-to-width-down/1000?cb=20250825145119" group-title="JAPÃO",J-COM BS
-http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31&isp=6&bind=0&uin=159413&playseek=0&timestamp=1732380849&sign=2a87d11ca6d93311ef31ab7f2b8e5919140bd936c2dd98a4b18d07936b94a3ed
-#EXTINF:-1 tvg-id="グリーンチャンネル_jp" tvg-name="グリーンチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-211-400x400.png" group-title="JAPÃO",グリーンチャンネル
-http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs14&isp=6&bind=0&uin=159413&playseek=0&timestamp=1732380940&sign=c2eb10631ba99427b7b64b3d5f6890b7224ac3577940e2c64fba2847fa543b7a
+http://103.255.250.188:5002/bs20.m3u8?channel=zhongying&gid=bs20&token=guoziyun
+#EXTINF:-1 tvg-id="J-COM-BS_jp" tvg-name="J-COM BS" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-260-400x400.png" group-title="JAPÃO",J-COM BS
+http://103.255.250.188:5002/bs31.m3u8?channel=zhongying&gid=bs31&token=guoziyun
+#EXTINF:-1 tvg-id="グリーンチャンネル_jp" tvg-name="グリーンチャンネル" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-164-400x400.png" group-title="JAPÃO",グリーンチャンネル
+http://103.255.250.188:5002/bs14.m3u8?channel=zhongying&gid=bs14&token=guoziyun
 #EXTINF:-1 tvg-id="ショップチャンネル_jp" tvg-name="ショップチャンネル" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png" group-title="JAPÃO",ショップチャンネル
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 #EXTINF:-1 tvg-id="QVC_jp" tvg-name="QVC" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/117_qvc_002.png" group-title="JAPÃO",QVC
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1 tvg-id="rch_45" tvg-name="ウェザーニュースLiVE" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/107_whethernews.png" group-title="JAPÃO",ウェザーニュースLiVE
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/78/6d/1c786d3f-0b2a-e0be-95e7-2a0b410d26de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1200x630wa.png" group-title="JAPÃO",NHKワールド JAPAN
+#EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-038-400x400.png" group-title="JAPÃO",NHKワールド JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn_002.png" group-title="JAPÃO",FNNプライムオンライン
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
@@ -11235,8 +11243,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rak
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="rch_114" tvg-name="九州・沖縄 街ネタ" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/188_kyushu_002.png" group-title="JAPÃO",九州・沖縄 街ネタ
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Stockvoice TV" tvg-logo="https://www.stockvoice.tv/images/common/logo.png" group-title="JAPÃO",Stockvoice TV
-https://p14080-live02.videog.jp/stockvoice/abr-streamnt/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="rch_97" tvg-name="日テレプロレス" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/124_ntvprowrestling.png" group-title="JAPÃO",日テレプロレス
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="rch_73" tvg-name="手塚プロダクションTV" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/142_tezukapro_002.png" group-title="JAPÃO",手塚プロダクションTV
@@ -11245,12 +11251,10 @@ https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakut
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
 #EXTINF:-1 tvg-id="fishing" tvg-name="釣りチャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/198_fishing_002.png" group-title="JAPÃO",釣りチャンネル
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-fishinghlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="shogi" tvg-name="将棋チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/205_shogi.png" group-title="JAPÃO",将棋チャンネル
+#EXTINF:-1 tvg-id="shogi" tvg-name="将棋チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/shogi/logo.png" group-title="JAPÃO",将棋チャンネル
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="mahjong" tvg-name="麻雀チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/206_mahjong.png" group-title="JAPÃO",麻雀チャンネル
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="rch_92" tvg-name="TOKYO MX チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/108_mx_002.png" group-title="JAPÃO",TOKYO MX チャンネル
-https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8
 #EXTINF:-1 tvg-id="FastTV_17live" tvg-name="Free TV NEWS Powered by 17LIVE" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/17live/channel_logo" group-title="JAPÃO",Free TV NEWS Powered by 17LIVE
 https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
 #EXTINF:-1 tvg-id="FastTV_tokai" tvg-name="東海ロキポch" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/tokai/channel_logo" group-title="JAPÃO",東海ロキポch
@@ -11414,9 +11418,9 @@ https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/in
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno (México, TDT 1.1) - La Granja VIP 2
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 3) - Big Brother All Stars
-https://video-auth8.iol.pt/live_tvi/live_tvi/playlist.m3u8
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars 24h
-https://video-auth5.iol.pt/live_tvi_direct/live_tvi_direct/playlist.m3u8
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 #EXTINF:-1 tvg-id="TVI.Internacional.pt" tvg-name="TVI Internacional" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tviinternacional.png" group-title="REALITY",TVI Internacional (Portugal, feed FTA) - Big Brother All Stars
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tviint.m3u8
 #EXTINF:-1 tvg-id="Canale.5.it" tvg-name="Canale 5" tvg-logo="https://static.epg.best/it/Canale5.it.png" group-title="REALITY",Canale 5 (Itália, DTT 5) - Grande Fratello VIP 9
@@ -11443,10 +11447,10 @@ https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 https://stream.universal.org.uy/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Showven.png/250px-Showven.png" group-title="VENEZUELA",ShowVen TV
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
-#EXTINF:-1 tvg-id="Globovision.ve" tvg-logo="https://www.globovision.com/img/gv-logo-og.png" group-title="VENEZUELA",Globovision
-http://181.78.8.199:8000/play/a09k/index.m3u8
 #EXTINF:-1 tvg-id="Venevision.ve" tvg-logo="https://w2-venevision-com.s3.amazonaws.com/public/media/seo/logo-venevision_600x600.png" group-title="VENEZUELA",Venevision
 http://181.78.8.199:8000/play/a0if/index.m3u8
+#EXTINF:-1 tvg-id="Globovision.ve" tvg-logo="https://www.globovision.com/img/gv-logo-og.png" group-title="VENEZUELA",Globovision
+http://181.78.8.199:8000/play/a09k/index.m3u8
 #EXTINF:-1 tvg-id="ValeTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Logo_de_VALE_TV.png/250px-Logo_de_VALE_TV.png" group-title="VENEZUELA",Vale TV
 https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 #EXTINF:-1 tvg-id="VepacoTV.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logo-Vepaco-TV.png" group-title="VENEZUELA",Vepaco TV
@@ -17216,8 +17220,6 @@ https://live-hls-web-aja.getaj.net/AJA/01.m3u8
 https://cdn.catiacast.video/abr/78054972db7708422595bc96c6e024ac/playlist.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-id="AlArabiya.uk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOFxyDXvMqzluYDtpAGClZQ2Rl7SWcurIjsz2rg8F71u4sJLxnxvJfeegYL24&s",Al Arabiya (Arabic)
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="AlJazeeraArabic.qa" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_D9WOAaoPC8yyCvYzHJpvW8L72lbzeA_1Rk2-f3J4P3pczmQXR1UyFtSehA&s",Al Jazeera Arabic
-https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="516389" tvg-name="Al Jazeera" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png" group-title="NEWS WORLD",Al Jazeera Arabic
 https://live-hls-web-aja.getaj.net/AJA/03.m3u8
 #EXTINF:-1 group-title="BUSINESS NEWS" tvg-id="Ameritrade.us" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71CZKwin9mL.png",Ameritrade (1080p) [Not 24/7]
