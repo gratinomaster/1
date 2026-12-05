@@ -11618,7 +11618,11 @@ https://live-as-03-03.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAi
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="https://keyframe-cdn.abcnews.com/streamprovider11.jpg" group-title="NEWS WORLD",ABC News Live
 https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
 #EXTINF:-1 tvg-id="CBS.News.National.Stream.us2" tvg-logo="https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg" group-title="NEWS WORLD",CBS News 24/7
-https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/a1e32c94-a4d5-4653-8ac1-bb3ffa94b386:CHS/master.m3u8
+https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/ada405f8-1592-4646-a39a-864b002480bf:TUL/master.m3u8
+#EXTINF:-1 tvg-id="Fox.News.Channel.HD.us2" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg?ve=1&tl=1" group-title="NEWS WORLD",Fox News Channel
+https://247.foxnews.com/hls/live/2003586/FNCHLSv3/master.m3u8?hdnea=exp=1796444081~acl=/*~hmac=a2ce41576ab0092ee625b4ba9b098f36e3d3ce8b1f6945b04a3d5bda0967178c
+#EXTINF:-1 tvg-id="Fox.Business.HD.us2" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg?ve=1&tl=1" group-title="NEWS WORLD",Fox Business
+https://247.foxbusiness.com/hls/live/2003756/FBNHLSv3/master.m3u8?hdnea=exp=1796444081~acl=/*~hmac=a2ce41576ab0092ee625b4ba9b098f36e3d3ce8b1f6945b04a3d5bda0967178c
 #EXTINF:-1 group-title="TV ABERTA" tvg-id="Globo SP_local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/TV_Globo_2024_azul.png/480px-TV_Globo_2024_azul.png",TV GLOBO - RJ
 http://streaming.sattvgo.com.br/GLOBO_HD/index.m3u8
 #EXTINF:-1 group-title="TV ABERTA" tvg-id="Globo.br" tvg-name="GLOBO HD (NOVA)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png",GLOBO HD (NOVA)
@@ -19380,5 +19384,5 @@ https://archive.org/download/wheel-of-fortune-season-44-episode-8422-october-13-
 https://archive.org/download/wheel-of-fortune-season-44-episode-8421-october-12-2026-columbus-day/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238421%20%28October%2012%2C%202026%2C%20Columbus%20Day%29.mp4
 #EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/wheel-of-fortune-season-44-episode-8420-october-9-2026",Wheel of Fortune Episode #8420 (October 9, 2026)
 https://archive.org/download/wheel-of-fortune-season-44-episode-8420-october-9-2026/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238420%20%28October%209%2C%202026%29.mp4
-#EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/wheel-of-fortune-season-44-episode-8419-october-8-2026",Wheel of Fortune Episode #8419 (October 8, 2026)
-https://archive.org/download/wheel-of-fortune-season-44-episode-8419-october-8-2026/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238419%20%28October%208%2C%202026%29.mp4
+#EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/img-3884_202610",ETERNALLY YOURS - Joe vs. Joe/The Tannenbaum Company/Cannonball Entertainment/CBS Studios (2026)
+https://archive.org/download/img-3884_202610/ScreenRecording_10-14-2026%2006-14-40_1.mov
