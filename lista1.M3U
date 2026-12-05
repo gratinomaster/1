@@ -11173,6 +11173,8 @@ https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
 http://45.170.130.224:8000/play/a025/index.m3u8
 #EXTINF:-1 tvg-id="COLORS.in" tvg-name="Colors" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/ILlLhGoA.png" tvg-language="Hindi" group-title="INDIA",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="STAR.PLUS.HD.in" tvg-name="Star Plus HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" tvg-language="Hindi" group-title="INDIA",Star Plus HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:starplusuk1.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-id="SONY.MAX.in" tvg-name="Sony Max" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/UBYYWK17.png" tvg-language="Hindi" group-title="INDIA",Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-id="COLORS.CINEPLEX.in" tvg-name="Colors Cineplex" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/3AallzyK.png" tvg-language="Hindi" group-title="INDIA",Colors Cineplex
@@ -11215,6 +11217,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
 #EXTINF:-1 tvg-id="COLORS.MARATHI.HD.in" tvg-name="Colors Marathi HD" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/KMxloEfD.png" tvg-language="Marathi" group-title="INDIA",Colors Marathi HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ZEE.MARATHI.HD.in" tvg-name="Zee Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-marathi-hd-in.png" tvg-language="Marathi" group-title="INDIA",Zee Marathi HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeemarathi.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-id="DD.NEWS.in" tvg-name="DD News" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/QYyzgnaZ.png" tvg-language="Hindi" group-title="INDIA",DD News
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
 #EXTINF:-1 tvg-id="DD.INDIA.in" tvg-name="DD India" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/tXJR5X5e.png" tvg-language="English" group-title="INDIA",DD India
@@ -11306,8 +11310,12 @@ https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 #EXTINF:-1 tvg-id="NHKワールド-JAPAN_jp" tvg-name="NHKワールド JAPAN" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-038-400x400.png" group-title="JAPÃO",NHKワールド JAPAN
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="CNNj_jp" tvg-name="CNNj" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-180-400x400.png" group-title="JAPÃO",CNNj
+http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 #EXTINF:-1 tvg-id="rch_108" tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn_002.png" group-title="JAPÃO",FNNプライムオンライン
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="rch_115" tvg-name="MBSニュース" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" group-title="JAPÃO",MBSニュース
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="rch_101" tvg-name="日テレNEWSセレクト" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/110_ntvnewsselect.png" group-title="JAPÃO",日テレNEWSセレクト
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="rch_114" tvg-name="九州・沖縄 街ネタ" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/188_kyushu_002.png" group-title="JAPÃO",九州・沖縄 街ネタ
@@ -11482,7 +11490,7 @@ https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno (México, TDT 1.1) - La Granja VIP 2
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 3) - Big Brother All Stars
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvireality.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars 24h
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
@@ -11494,6 +11502,10 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3
 https://live-fi.tvkaista.net/mtv3/live.m3u8
 #EXTINF:-1 tvg-id="Liv.fi" tvg-name="Liv" tvg-logo="https://img.ilcdn.fi/kUWAh_c7THvhDMWy__2EE6Bsw9s=/0x40/smart/filters:quality(86)/il-telkku-image.prod.il.fi%2F1732877701" group-title="REALITY",Liv (Finlândia, lifestyle/reality)
 https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="JIM.fi" tvg-name="JIM" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/jim-fi.png" group-title="REALITY",JIM (Finlândia, FTA) - reality/documentário
+https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
+#EXTINF:-1 tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/finland/nelonen-fi.png" group-title="REALITY",Nelonen (Finlândia, FTA) - reality/entretenimento
+https://live-fi.tvkaista.net/nelonen/live.m3u8
 #EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-logo="https://media.chilevision.cl/logo.png" group-title="REALITY",Chilevisión (Chile, TDT 11) - Gran Hermano 3 (estreia em breve)
 http://181.78.88.113:9800/play/a05h/index.m3u8
 #EXTINF:-1 tvg-id="STAR.MAA.HD.in" tvg-name="Star Maa HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Maa.png" group-title="REALITY",Star Maa (Índia) - Bigg Boss Telugu 10
@@ -11502,7 +11514,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="STAR.JALSHA.HD.in" tvg-name="Star Jalsha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/Star_Jalsha_logo_2023.png" group-title="REALITY",Star Jalsha HD (Índia) - Bigg Boss Bangla
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-id="ASIANET.HD.in" tvg-name="Asianet HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="REALITY",Asianet HD (Índia) - Bigg Boss Malayalam 8
+#EXTINF:-1 tvg-id="ASIANET.HD.in" tvg-name="Asianet HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" group-title="REALITY",Asianet HD (Índia) - Bigg Boss Malayalam 8
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="VIJAY.HD.in" tvg-name="Star Vijay HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="REALITY",Star Vijay (Índia, feed internacional) - Bigg Boss Tamil 10
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
@@ -11544,68 +11556,40 @@ https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 https://stream.guarotv.net:3592/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="TeleAragua.ve" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/TeleAragua_Logo.png/250px-TeleAragua_Logo.png" group-title="VENEZUELA",TeleAragua
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
-#EXTINF:-1 group-title="RTP",24 Horas de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261204000000e332t2267.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",24 Horas de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261203000000e331t3405.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261204105118e221t0585.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Praça da Alegria de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261203105118e220t0461.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261204090118e242t0356.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261203090118e241t0366.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 11 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261204112727e332t1003.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 11 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261203112726e331t4304.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 10 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261204102725e289t5668.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 10 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261203102727e288t0631.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261204093724e235t8290.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261203093724e234t9034.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Mundo Automóvel de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261205161005e286t5885d_lo.mp4,/h264/512x384/p14428/p14428_1_20261205161005e286t5885d.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Mundo Automóvel de 04 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261204161005e285t5041d_lo.mp4,/h264/512x384/p14428/p14428_1_20261204161005e285t5041d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Mundo Automóvel de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p14428/p14428_1_20261203161006e284t4727d_lo.mp4,/h264/512x384/p14428/p14428_1_20261203161006e284t4727d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",O Segredo dos Números de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d_lo.mp4,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",O Segredo dos Números de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261203161006e080t4643d_lo.mp4,/h264/512x384/p16566/p16566_1_20261203161006e080t4643d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261204000000e246t7939.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261203235800e244t6676.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Dossier de Imprensa Episódio 35 - de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16183/p16183_1_20261203233153e035t6104.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Estado da Arte Episódio 40 - de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16207/p16207_1_20261203230746e040t2717.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Grande Debate de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16293/p16293_1_20261203230952et1205.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Jornal 2 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261204220733e333t6550.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Jornal 2 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261203220734e332t0101.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Telejornal Açores de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261204211750et9854.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Telejornal Açores de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261203212348et6480.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 21 de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261204220148e332t2571.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Notícias 21 de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261203220145e331t4827.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Primeiro Amor Episódio 4 - de 04 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261204161102e004t2175d_lo.mp4,/h264/512x384/p7453/p7453_1_20261204161102e004t2175d.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Primeiro Amor Episódio 3 - de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p7453/p7453_1_20261203161102e003t8382d_lo.mp4,/h264/512x384/p7453/p7453_1_20261203161102e003t8382d.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16046/p16046_1_20261204090118e242t0356.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",Telejornal de 04 dez 2026
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261204203118e338t0551.mp4,.urlset/master.m3u8
-#EXTINF:-1 group-title="RTP",Telejornal de 03 dez 2026
-https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_20261203205118e337t0421.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",24 Horas de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16068/p16068_1_20261204000000e332t2267.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 10 de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261205103123e290t6389.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 10 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16156/p16156_1_20261204102725e289t5668.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 11 de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261205113125e333t0865.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 11 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16157/p16157_1_20261204112727e332t1003.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias 21 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16165/p16165_1_20261204220148e332t2571.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Notícias Noite 2ª Edição de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16166/p16166_1_20261204000000e246t7939.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Praça da Alegria de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261204105118e221t0585.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Telejornal Açores de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16191/p16191_1_20261204211750et9854.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Jornal 2 de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16194/p16194_1_20261204220733e333t6550.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Esta Língua Que Nos Une de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16200/p16200_1_20261204093724e235t8290.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",O Segredo dos Números de 04 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d_lo.mp4,/h264/512x384/p16566/p16566_1_20261204161005e081t4955d.mp4,.urlset/master.m3u8
+#EXTINF:-1 group-title="RTP",Bom Dia Portugal Fim de Semana de 05 dez 2026
+https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16050/p16050_1_20261205090118e097t0295.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="YT",BIG BROTHER
 https://www.youtube.com/results?search_query=big+brother&sp=EgJAAQ%253D%253D
 #EXTINF:-1 group-title="YT",A FAZENDA
@@ -11691,13 +11675,11 @@ https://live-as-10-05.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAi
 #EXTINF:-1 group-title="GLOBO AO VIVO",AO VIVO: Assista ao Jornal da Manhã
 https://live-as-10-28.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJVUyIsImRvbWFpbiI6ImxpdmUtYXMtMTAtMjgudmlkZW8uZ2xvYm8uY29tIiwiZXhwIjoxNzk2NDAzNDEwLCJpYXQiOjE3OTYzODE4MTAsImlzcyI6InBsYXliYWNrLWFwaS1wcm9kLWdjcCIsIm93bmVyIjoiIiwicGF0aCI6Ii9saXZlL2YoYk1pbj0zMTM5ODQpL3JlZGViYWhpYS9wbGF5bGlzdC5tM3U4In0.MAArO54Fj2oFZ65raKk-fcWmXzYgeVgnJxIavLx1s4IyvaAko3koB9LkJinoYP1-cJ7-Ome4JBKRA9ycaonEawJ-X_2G3geOwEUI8X767wVXQpx_AcMSHFxSHN_2y84LEdraJDJUaa7c6geywowq63CMNCHtz4aTTZ5IObqafphzcRew86klIH5J5dX_ilvEN8kXKUaQPCQWBITvUyWLAMmKynO7kxmmczi8kyZZHpX3k24jyYxEDFje7ByNYuMfdKI_jxYBA_otwzAfwNKsEJtg6TnATBL9FPRsPhQelIpWEGBvGmdNBQYCBVmg_ruDYRwZGyr6jqTD660XA26OBQ/live/f(bMin=313984)/redebahia/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/49/CBN.png" group-title="NEWS WORLD",CBN SP
-https://live-as-03-03.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJVUyIsImRvbWFpbiI6ImxpdmUtYXMtMDMtMDMudmlkZW8uZ2xvYm8uY29tIiwiZXhwIjoxNzk2NDM4MDIwLCJpYXQiOjE3OTY0MTY0MjAsImlzcyI6InBsYXliYWNrLWFwaS1wcm9kLWdjcCIsIm93bmVyIjoiIiwicGF0aCI6Ii9saXZlL2YoYk1pbj0zMTM5ODQsZHZyPTEyMCkvY2Juc3AyNGhhL3BsYXlsaXN0Lm0zdTgifQ.JwFUchjDDOxrd-XtbSNtWfE1OxIr6dAYeMDQ44zJQYjqnzAbMmii2rBqHOQWtrV2FPN__2fr2EiK-Xvvyu1uJrETdkx2iUlMCOiHMmoPuhutuPWl6W8AKo70ksOKHs8Gg4TUS6jkU8V47ghkq2suledXq88wF7zIVnVwa66a_S5gu7emR-TuDDSEKTLBYQfNdVNKRCG_z1WX-HshbPpkDyn_059-aSVb1UGlK1LvjFbQpjHkGG0l_DLOv2O4plKTwo4gS_sPEnrrhbabBOAinHvT8XbIZJTV-iZvczMsQaqustZomN7kuw-jzOy-vMT2JCd_yo2nMvIlTt1SDPPdtQ/live/f(bMin=313984,dvr=120)/cbnsp24ha/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.Business.HD.us2" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg?ve=1&tl=1" group-title="NEWS WORLD",Fox Business Go | Fox News Video
-https://247.foxbusiness.com/hls/live/2003756/FBNHLSv3/master.m3u8?hdnea=exp=1796477379~acl=/*~hmac=91b498f9583a7284c9b0a44e38e130d50626242684d25f6729842a4694ccf80b
-#EXTINF:-1 tvg-id="Fox.News.Channel.HD.us2" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg?ve=1&tl=1" group-title="NEWS WORLD",Watch Fox News Channel Online | Stream Fox News
-https://247.foxnews.com/hls/live/2003586/FNCHLSv3/master.m3u8?hdnea=exp=1796477379~acl=/*~hmac=91b498f9583a7284c9b0a44e38e130d50626242684d25f6729842a4694ccf80b
-#EXTINF:-1 tvg-id="CBS.News.National.Stream.us2" tvg-logo="https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg" group-title="NEWS WORLD",Watch CBS News 24/7, our free live news stream
-https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/ef7d3ccd-ab23-464b-bc03-1696aaa6c85b:DLS/master.m3u8
+https://redirector.gvt1.com/api/manifest/hls_variant/requiressl/yes/source/dclk_video_ads/id/4b51892fe3731889/itag/0/playlist_type/DVR/xpc/EgVovf3BOg%3D%3D/acao/yes/ctier/L/hfr/all/keepalive/yes/ip/0.0.0.0/ipbits/0/expire/1796586361/sparams/ip,ipbits,expire,requiressl,source,id,itag,playlist_type,xpc,acao,ctier,hfr/signature/5C838B9C160B00D02CC5EA96BABB92DBA658B6ED.BB6A150B0003DC35F5A05D4A1BC02DD83957E676/key/ck2/cpn/Y0r1EDE5m5x2SjtO/file/index.m3u8
+#EXTINF:-1 tvg-id="Fox.Business.HD.us2" tvg-name="Fox Business" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg" group-title="NEWS WORLD",Fox Business
+https://tvsen6.aynaott.com/foxbusiness/index.m3u8
+#EXTINF:-1 tvg-id="Fox.News.Channel.HD.us2" tvg-name="Fox News Channel" tvg-logo="https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg" group-title="NEWS WORLD",Fox News Channel
+https://tvsen6.aynaott.com/foxnews/index.m3u8
 #EXTINF:-1 group-title="TV ABERTA" tvg-id="Globo SP_local" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/TV_Globo_2024_azul.png/480px-TV_Globo_2024_azul.png",TV GLOBO - RJ
 http://streaming.sattvgo.com.br/GLOBO_HD/index.m3u8
 #EXTINF:-1 group-title="TV ABERTA" tvg-id="Globo.br" tvg-name="GLOBO HD (NOVA)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png",GLOBO HD (NOVA)
@@ -17326,7 +17308,7 @@ https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtp3
-https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/manifest.mpd
 #EXTINF:-1 group-title="TV" tvg-id="SICNoticias.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICNoticias.pt.png",SIC Notícias
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
@@ -17377,12 +17359,12 @@ https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI_Ficcao.m3u8
 https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI_Reality.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="SICReplay.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICReplay.pt.png",SIC Replay
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
-#EXTVLCOPT:http-origin=https://sic.pt
+#EXTVLCOPT:http-origin=https://opto.sic.pt
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="SICAltaDefinicao.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICAltaDefinicao.pt.png",SIC Alta Definição
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
-#EXTVLCOPT:http-origin=https://sic.pt
+#EXTVLCOPT:http-origin=https://opto.sic.pt
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="PortoCanal.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PortoCanal.pt.png",Porto Canal
@@ -17433,8 +17415,14 @@ https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="ForaTedioTV.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ForaTedioTV.br.png",Fora Tedio TV
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CanalMacau.mo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDMMacauSatellite.mo.png",TDM - Teledifusão de Macau (PT)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://www.tdm.com.mo
+#EXTVLCOPT:http-referrer=https://www.tdm.com.mo/
 https://globallive.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TDMMacauSatellite.mo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDMMacauSatellite.mo.png",TDM - Teledifusão de Macau (CN)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://www.tdm.com.mo
+#EXTVLCOPT:http-referrer=https://www.tdm.com.mo/
 https://globallive.tdm.com.mo/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TVZimbo.ao" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVZimbo.ao.png",TV Zimbo
 https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
@@ -17661,7 +17649,9 @@ https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TVManaMocambique.mz" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVManaMocambique.mz.png",TV Maná Moçambique
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TVCancaoNova.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVCancaoNova.pt.png",Canção Nova
-https://5c65286fc6ace.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-referrer=https://tv.cancaonova.pt/
+https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream/manifest.mpd
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png",Rádio RTP Antena 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -18185,22 +18175,22 @@ https://video-auth1.iol.pt/beachcam/murtosa/playlist.m3u8
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal - 3/12/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/12/03/c654935c-a23f-432d-9400-3ff7cb561ee9/video.m3u8
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal - 26/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/26/cf0207d8-be7e-4034-8785-6f6781146753/video.m3u8
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal - 19/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/19/8649a5d5-df06-4947-abf3-fe907adbc84a/video.m3u8
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal - 12/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/13/8c173d53-6f89-46e3-b2a6-90e674ad1be5/video.m3u8
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal - 5/11/2026
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/06/548a0920-9491-4a83-b7aa-84e9f6a50f15/video.m3u8
@@ -18626,25 +18616,30 @@ https://cdn.jwplayer.com/manifests/Mbkr8pJ8.m3u8
 https://cdn.jwplayer.com/manifests/3AhzNuqR.m3u8
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal - 15/4/2022
 https://content.jwplatform.com/manifests/jL3dl5uq.m3u8
+#EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 4/12/2026
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
+https://videos.impresa.pt/videos/hls/sicnot/2026/12/04/a15d6f1b-e8d1-4e2d-86e0-e864743778e2/video.m3u8
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 27/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/28/7e791d3a-ade7-44ed-b5e4-2442cecfdcbb/video.m3u8
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 20/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/21/d4c77fd8-3135-4396-8f4c-f87ddac3400a/video.m3u8
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 13/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/13/4da801f2-6d1a-499b-8658-a1cb9b80673b/video.m3u8
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 6/11/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://videos.impresa.pt/videos/hls/sicnot/2026/11/06/7232f4d2-7618-4edd-9578-07f821dbe738/video.m3u8
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 30/10/2026
 https://videos.impresa.pt/videos/hls/sicnot/2026/10/30/71bd683c-606e-4702-850e-f279cf3c6ae9/video.m3u8
@@ -19411,11 +19406,6 @@ https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/in
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e4cce7421f2843fe94915343372ba185:a55effc1eb5ccf1af1c4f09abbb1cd39
 https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd
-#EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID - 4/12/2026
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
-#EXTVLCOPT:http-origin=https://sicnoticias.pt
-#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
-https://videos.impresa.pt/videos/hls/sicnot/2026/12/04/a15d6f1b-e8d1-4e2d-86e0-e864743778e2/video.m3u8
 #EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/wheel-of-fortune-season-44-episode-8445-november-13-2026",Wheel of Fortune Episode #8445 (November 13, 2026)
 https://archive.org/download/wheel-of-fortune-season-44-episode-8445-november-13-2026/Wheel%20of%20Fortune%20%5BSeason%2044%5D%20Episode%20%238445%20%28November%2013%2C%202026%29.mp4
 #EXTINF:-1 group-title="VOD" tvg-logo="https://archive.org/services/img/wheel-of-fortune-season-44-episode-8434-november-12-2026",Wheel of Fortune Episode #8444 (November 12, 2026)
