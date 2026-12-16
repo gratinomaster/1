@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Canal.Chilevisión.(CHV).cl" tvg-name="Chilevisión" tvg-chno="11.1" tvg-logo="https://iptv-epg.org/images/KVJI8H1Mt-VVIWzDW7uMtp5t5SE5evJfhSnK8mVVOLyH9GwpRNebO10-f16PpOqBevY7xmR1YpscJOd5MqV4N9vdszzkvRuTyAXxXlUcHYfkqiQ" group-title="REALITY",Chilevisión (Chile, TV aberta 11.1) - emissora do Gran Hermano 3 (Casa de Cristal)
+http://186.33.57.100:8000/play/a13e/index.m3u8
 #EXTINF:-1 group-title="GLOBO AO VIVO" tvg-id="TV Bahia HD.br" tvg-logo="https://i.imgur.com/k4fl1wF.png",TV Bahia
 http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1, Computer Chronicles - 01x01 - Mainframes to Minis to Micros
