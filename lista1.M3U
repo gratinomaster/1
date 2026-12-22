@@ -1027,18 +1027,14 @@ http://45.5.119.43:4000/play/a05o/index.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" logo="https://logosandtypes.com/wp-content/uploads/2020/11/channel-5-mexico.svg" group-title="Reality Show's Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Canal_5_mexico.png/500px-Canal_5_mexico.png",Canal 5
 http://38.49.128.38:8000/play/a0n6/index.m3u8
-http://190.11.225.124:5000/live/canal5_hd/playlist.m3u8
 #EXTINF:0 type="stream" channelId="3209" group-title="Reality Show's Live", 1 Univisión
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://190.92.10.66:4000/play/a005/index.m3u8
-http://cord-cutter.net:8080/wY96uK/850378/15336
 #EXTINF:0 type="stream" channelId="3209" group-title="Reality Show's Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png", 2 Univisión
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://172.93.102.112:8989/158765_.m3u8
-https://e4.thetvapp.to/hls/UnivisionEast/index.m3u8
-http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/1099/index.m3u8
 #EXTINF:0 type="stream" channelId="3209" group-title="Reality Show's Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png", 3 Univisión
 http://tv.proyectox.vip:8080/asdsdIlLasOOoWsdsdaw/cK9ceDN2tC/8395
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5-yl63zZKG2zwmCEwPzvzzcuvLAnvnvi1frUL_D3lHA&s=10" group-title="Reality Show's Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png", 2 Unimas
@@ -1085,8 +1081,6 @@ https://webtvstream.bhtelecom.ba/hls19/zadruga_live3_1200.m3u8
 https://d2lckchr9cxrss.cloudfront.net/out/v1/c73af7694cce4767888c08a7534b503c/index.m3u8
 #EXTINF:-1 group-title="Reality Show's Live" tvg-logo="https://raw.githubusercontent.com/RokuIL/Live-From-Israel/master/Logos/Big%20Brother.png",BIG BROTHER ISRAEL (VPN) 2
 https://cdnapisec.kaltura.com/p/2748741/sp/2748741/playManifest/entryId/1_6fr5xbw2/deliveryProfileId/672/protocol/https/format/applehttp/index_3.m3u8
-# M3UPT.com - IPTV playlist in M3U format with TV and radio stations in Portuguese. Public and official streams only.
-# 📺 TV
 #EXTINF:-1 group-title="TV" tvg-id="RTP1.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png",RTP 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -1221,10 +1215,6 @@ https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #https://cdn-tiva-video04-logicahost-com-br.soultv.com.br/assimeportugal/assimeportugal/playlist.m3u8
 https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="CamoesTV.ca" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CamoesTV.ca.png",Camões TV
-#https://live-ak.vimeocdn.com/exp=1764273626~acl=%2F77c278c8-94bf-43f5-b687-9943fc5fc114%2F%2A~hmac=8ebd12673e724774d8256a06016552feab106a2f6431fd800acd60fd61cc28c4/77c278c8-94bf-43f5-b687-9943fc5fc114/avc/hls.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="RecordTVEuropa.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RecordTVEuropa.pt.png",RecordTV Europa
-#https://viamotionhsi.netplus.ch/live/eds/rederecordinternacional/browser-HLS8/rederecordinternacional.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TVBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",TV Brasil
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://tvbrasilplay.com.br
@@ -1250,9 +1240,6 @@ https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTVLCOPT:http-origin=https://www.camara.leg.br
 #EXTVLCOPT:http-referrer=https://www.camara.leg.br/
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="CanalFutura.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalFutura.br.png",Canal Futura
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://tv.unisc.br/hls/test.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TVCultura.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVCultura.br.png",TV Cultura
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://cultura.uol.com.br
@@ -1265,9 +1252,6 @@ https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="ForaTedioTV.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ForaTedioTV.br.png",Fora Tedio TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="LotusTV.mo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/LotusTV.mo.png",Lotus Macau
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://cdn1.skygo.mn/live/disk1/Lotus/HLS-FTA/Lotus.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CanalMacau.mo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDMMacauSatellite.mo.png",TDM - Teledifusão de Macau (PT)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.tdm.com.mo
@@ -1331,9 +1315,6 @@ https://jamieoliver-xumo.amagi.tv/playlist.m3u8
 #EXTINF: -1 group-title="TV" tvg-id="TastemadeInternational.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TastemadeInternational.us.png",Tastemade International
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00047-tastemade-tastemadees16international24i-ono/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="PBSAmerica.uk" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PBSAmerica.uk.png",PBS America
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://pbs-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="EuronewsEnglish.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Euronews.png",Euronews EN
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
@@ -1431,15 +1412,6 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CNNInternational.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNNInternational.us.png",CNN
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="FoxNewsChannel.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/FoxNewsChannel.us.png",Fox News
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://stream.livenewsplay.com:9443/hls/foxnews/foxsd.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="LiveNOWfromFOX.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/LiveNOWfromFOX.us.png",LiveNOW from Fox
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://d3tlzddkbbpp5n.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9uzjfw11uj9nn/LiveNOW_from_FOX.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="ABCNewsLive.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ABCNewsLive.us.png",ABC News Live
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CBSNews247.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CBSNews247.us.png",CBS News
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
@@ -1451,9 +1423,6 @@ https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL2-CTR-4s/Live/channel(
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #https://86ebec83.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/664c4e83-13c7-4898-ada9-80b89d4c2d2c/5.m3u8
 https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="BloombergTV.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BloombergTV.us.png",Bloomberg TV Brasil
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://bloomberg-bloomberg-3-br.samsung.wurl.com/manifest/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="BloombergTV.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BloombergTV.us.png",Bloomberg TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-03-0Yn1cQZHOtP_live.m3u8
@@ -1464,9 +1433,6 @@ https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/arirang_1gch.smil/playlist.m3u8
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="KBSWorld.kr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/KBSWorld.kr.png",KBS World
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CNAInternational.sg" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNAInternational.sg.png",CNA International
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://mediacorp-nca-prod-videos-bclive.akamaized.net/6379472319112/ap-southeast-1/6057994443001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGE2ODB1LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjA1Nzk5NDQ0MzAwMSIsImVobiI6Im1lZGlhY29ycC1uY2EtcHJvZC12aWRlb3MtYmNsaXZlLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYwNTc5OTQ0NDMwMDEiXSwianRpIjoiNjM3OTQ3MjMxOTExMiJ9.Cw77amOc6efNO32Sw9nD0SOhjQUc5ewKN8ZWJOPt15Y/playlist-hls.m3u8
@@ -1479,9 +1445,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="DW.de@Espanol" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Deutsche-Welle.png",Deutsche Welle Español
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="DWDeutsch.de" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Deutsche-Welle.png",Deutsche Welle Deutsch
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://dwamdstream106.akamaized.net/hls/live/2017965/dwstream106/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="DW.de@Arabic" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Deutsche-Welle.png",Deutsche Welle Arabic
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
@@ -1491,9 +1454,6 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="BFMTV.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BFMTV.fr.png",BFM TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="BFMBusiness.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BFMBusiness.fr.png",BFM Business
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 group-title="TV" tvg-id="TVE24h.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVE24h.pt.png",TVE 24h
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtve.es
@@ -1515,9 +1475,6 @@ https://crtvg-europa.flumotion.cloud/manifest.mpd
 #EXTINF:-1 group-title="TV" tvg-id="CanalMalagaRTV.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CanalMalagaRTV.es.png",Canal Málaga
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 http://canalmalaga-tv-live.flumotion.com/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="AragonTVInternacional.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AragonTVInternacional.es.png",Aragón TV Internacional
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#http://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="ETB1.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ETB1.es.png",ETB 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-referrer=https://www.eitb.eus/
@@ -1575,30 +1532,18 @@ https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="RakutenTVFamilyMovies.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RakutenTVFamilyMovies.es.png",Rakuten TV Family Movies
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="RetroCartoon.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RetroCartoon.br.png",Retrô Cartoon
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://stmv1.srvif.com/retrotv/retrotv/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="AnimeTV.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AnimeTV.br.png",Anime TV
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://stmv1.srvif.com/animetv/animetv/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="Geekdot.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Geekdot.br.png",Geekdot
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="Locomotion.ar" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Locomotion.ar.png",Locomotion
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 http://146.19.49.197:81/live/loco_hi/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="Gulli.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Gulli.fr.png",Gulli
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#http://99.27.51.147:8080/Gulli/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="ONFM.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ONFM.pt.png",On FM Portugal
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="RadioSines.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioSines.pt.png",Rádio Sines
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="RadioTVSalOne.cv" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioTVSalOne.cv.png",Rádio TV Sal One
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://fn.rtsp.me/0T6y6lbu31o0a12lfITqKw/1786730947/hls/9QdykDAy.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="TraceUrban.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TraceUrban.fr.png",Trace Urban
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
@@ -1632,12 +1577,6 @@ https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="XITE.nl" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/XITE.nl.png",XITE
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://xite-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="ClubbingTV.us" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ClubbingTV.us.png",Clubbing TV
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="1HDMusicTelevision.ru" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/1HDMusicTelevision.ru.png",1HD Music
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://sc.id-tv.kz/1hd.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="NRG91.gr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NRG91.gr.png",NRG 91 TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 http://tv.nrg91.gr:1935/onweb/live/playlist.m3u8
@@ -1647,13 +1586,6 @@ https://streamcdng5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sM
 #EXTINF:-1 group-title="TV" tvg-id="4fun.pl" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/4fun.pl.png",4Fun.TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="KpopTVPlay.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/KpopTVPlay.br.png",KpopTV Play
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
-#https://183.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="VH1.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/VH1.it.png",VH1 Italia
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://content.uplynk.com/channel/36953f5b6546464590d2fcd954bc89cf.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="FMITALIA.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/FMITALIA.it.png",FM Italia TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://stream1.xdevel.com/video0s975817-1182/stream/playlist.m3u8
@@ -1681,9 +1613,6 @@ https://f7ccf7fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 group-title="TV" tvg-id="RealMadridTV.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RealMadridTV.es.png",Real Madrid TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="FUELTV.at" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/FUELTV.at.png",Fuel TV BR
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://fueltv-fueltv-9-br.samsung.wurl.com/manifest/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="FUELTV.at" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/FUELTV.at.png",Fuel TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
@@ -1697,18 +1626,12 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="Motorvision.de" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Motorvision.de.png",Motorvision
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="SuperTennis.it" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SuperTennis.it.png",SuperTennis
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="FashionTVEurope.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/FashionTVEurope.fr.png",Fashion TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01546-fashiontv-fashiontv-rakutengb/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="WorldFashionChannel.ru" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/WorldFashionChannel.ru.png",World Fashion Channel
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://cdn.wfc.tv/cdn/stream-eng.m3u8
-#EXTINF:-1 group-title="TV" tvg-id="DubaiOne.ae" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/DubaiOne.ae.png",Dubai One
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-#https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="ICITele.ca" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ICITele.ca.png",ICI Television
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
@@ -1762,7 +1685,6 @@ https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/manifest.mpd
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-referrer=https://tv.cancaonova.pt/
 https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream/manifest.mpd
-# 📻 Radio stations
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png",Rádio RTP Antena 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -1959,7 +1881,6 @@ https://uk2.streamingpulse.com/ssl/radioavfm
 https://uk2.streamingpulse.com/ssl/vcr1
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png",Venice Classic Radio - Live
 https://uk2.streamingpulse.com/ssl/vcr2
-# Beachcam
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Vila Praia de Âncora
 https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/playlist.m3u8
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Viana do Castelo | Afife | Arda
@@ -2348,7 +2269,6 @@ https://video-auth1.iol.pt/beachcam/bccabedelocablepark/playlist.m3u8
 https://video-auth1.iol.pt/beachcam/matadouroskate/playlist.m3u8
 #EXTINF:-1 group-title="Beachcam" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png",Ria de Aveiro - Murtosa
 https://video-auth1.iol.pt/beachcam/murtosa/playlist.m3u8
-# Eixo do Mal
 #EXTINF:-1 media="true" group-title="Eixo do Mal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Eixo_do_Mal.png",Eixo do Mal S06E272 - 17/12/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
@@ -2364,7 +2284,6 @@ https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_yr0
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|dc78992f529ef533b63045b77abf254a:962844021d2ddce1250f7fee4b33ea36
 https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_sxriyso4/v/1/ev/7/flavorId/1_,gkf495uf,he0fr7hi,n8f3568j,l05apgx1,a07fxyzd,dz18j7v8,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-# Programa Cujo Nome Estamos Legalmente Impedidos de Dizer
 #EXTINF:-1 media="true" group-title="PCNELID" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PCNELID.png",PCNELID S06E256 - 18/12/2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
@@ -2380,7 +2299,6 @@ https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_uvn
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|01614c5ceb9a413196674df8f9564375:8f331f89bbaaf31beb518429552b4e4d
 https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_s1wpplv5/v/1/ev/7/flavorId/1_,yraix9a1,ehthfjcu,087eeva2,vtjzggej,mf99rdz3,9a79ftxt,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-# Isto é Gozar com Quem Trabalha
 #EXTINF:-1 media="true" group-title="IEGCQT" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S14E15 13-12-2026
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
@@ -2655,7 +2573,6 @@ https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_wsw
 #EXTINF:-1 media="true" group-title="IEGCQT" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",IEGCQT S11E13 30-03-2025
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|cd5506c34e70321cf31042cfd268cb81:3bf03fa25f512411d4ce48d63e8a8a1f
 https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_vp0l1txp/v/11/ev/14/flavorId/1_,764revv9,johyrm2i,mh7ini7k,59txmoh9,yty7a0tv,n0uvl8el,/forceproxy/true/name/a.mp4.urlset/manifest.mpd
-# 100 ou Mais
 #EXTINF:-1 media="true" group-title="100 ou Mais" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/100_ou_Mais.png",100 ou Mais - S01E01
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -2671,7 +2588,6 @@ https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_2
 #EXTVLCOPT:http-origin=https://www.rtp.pt
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b57fd50083e83bfd85bbc31a32cf47e1:3d5f6bcf52c213ac76f5b896ee95be4e
 https://streaming-vod.rtp.pt/drm-dash/nas2.share,/h264/512x384/p12607/p12607_1_20231228161006e003t8102d_lo.mp4,/h264/512x384/p12607/p12607_1_20231228161006e003t8102d.mp4,.urlset/manifest.mpd
-# O Planeta Vivo
 #EXTINF:-1 media="true" group-title="O Planeta Vivo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/O_Planeta_Vivo.png",O Planeta Vivo - S01E01
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -2696,7 +2612,6 @@ https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_202
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
 https://streaming-vod.rtp.pt/hls/nas2.share,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d_hi.mp4,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d_lo.mp4,/pt/h264/512x384/p13613/p13613_1_20240807161003e006t0948d.mp4,.urlset/index-f3-v1-a1.m3u8
-# This group contains fallback streams - to be used automatically by IPTV players that support channels with multiple sources
 #EXTINF:-1 group-title="Fallback" tvg-id="EuronewsPortuguese.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png",Euronews PT
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
@@ -2706,10 +2621,6 @@ https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="https://i.imgur.com/V562tpO.png",beIN Sports Xtra en Español
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
-# New DRM implementation test for IPTV app devs - https://github.com/xbmc/inputstream.adaptive/wiki/Integration-DRM
-#
-# DRM OK: Nuvio+IPTV - Nuvio One - Sintonia - OwnTV - VesperTV - TiviBro - OpenTV - Sparkle TV - iMPlayer - TiviMate - Kodi (v22)
-# DRM Legacy OK: Nuvio+IPTV - Nuvio One - Sintonia - Tiviate - Channelbox - OwnTV - StreamVault - VesperTV - TiviBro - OpenTV - OTT Navigator - Sparkle TV - iMPlayer - TiviMate - IPTVnator - Kodi (v21.3)
 #EXTINF:-1 group-title="DRM test" tvg-id="RTP1.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png",RTP 1 (DRM)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
@@ -2767,12 +2678,81 @@ https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/in
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e4cce7421f2843fe94915343372ba185:a55effc1eb5ccf1af1c4f09abbb1cd39
 https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd
-# ARABIC — canais de notícias árabes; atualizado em 04/12/2026.
-# Al Hadath (notícias 24h do grupo Al Arabiya) e Al Ekhbariya (notícias FTA da Arábia Saudita) foram adicionados após teste com FFmpeg; os dois decodificam vídeo e conferem com as emissoras.
-# EPG preservado: AE1 e IL1. Os IDs Al.Jazeera.HD.ae, Al.Arabiya.HD.ae, Al.Hadath.ae, Sky.News.Arabia.HD.ae, Saudi.Al.Ekhbariya.HD.ae, BBC.Arabic.ae e France.24.Arabic.ae têm programação em 04/12/2026 no AE1.
-# Ordem: notícias pan-arabes e internacionais, com os canais FTA agrupados por relevância; os novos canais usam os números 415 e 425 para não deslocar os existentes.
-# Logos em PNG raster servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# Fontes: https://www.aljazeera.net/live ; https://www.alhadath.net/ ; https://www.alarabiya.net/ ; https://www.skynewsarabia.com/live ; https://www.alekhbariya.net/ ; https://www.bbc.com/arabic ; https://www.france24.com/ar/
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.BR277" tvg-name="Foz do Iguaçu - BR277" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/br277-5a5e6199dd931-5b04548e405cd.jpg",Foz do Iguaçu - BR277
+https://video02.logicahost.com.br/portaldacidade/fozsentidopontedaamizade.stream/chunklist_w781220348.m3u8
+#EXTINF:-1 group-title="Reality Show's Live" tvg-id="RTLTVI.be" tvg-name="RTL-TVI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/RTL_TVI.svg/200px-RTL_TVI.svg.png",RTL-TVI (1080p)
+https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
+#EXTINF:-1 group-title="Reality Show's Live" tvg-id="RAITRE" tvg-name="IT: Rai 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",IT: Rai 3
+https://dumdumbullet.com/1011454237/bHg8wYxrId/79992114901
+#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE2.fr" tvg-name="France 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/France_2.svg/200px-France_2.svg.png",FRANCE 2
+http://69.64.57.208/france2/playlist.m3u8
+#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE3.fr" tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/France_3.svg/200px-France_3.svg.png",FRANCE 3
+http://69.64.57.208/france5/playlist.m3u8
+#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE4.fr" tvg-name="France 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/France_4.svg/200px-France_4.svg.png",FRANCE 4
+http://cord-cutter.net:8080/live/j3McKd/673709/160299.m3u8
+#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE5.fr" tvg-name="France 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/France_5.svg/200px-France_5.svg.png",FRANCE 5
+http://cord-cutter.net:8080/live/j3McKd/673709/160300.m3u8
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.SP" tvg-name="COORD HELICOPTEROS SP" tvg-logo="https://i.imgur.com/vH9XqXW.png",ESCUTA FREQUENCIA COORDENAÇÃO HELICOPTEROS - SP
+https://ssl1.transmissaodigital.com:20101/HELI127.35RCB
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.MARTE" tvg-name="ATIS CAMPO DE MARTE" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA ATIS DE CAMPO DE MARTE
+https://ssl1.transmissaodigital.com:20102/127.725ATISMARTERCB
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.MARTE.SOLO" tvg-name="SOLO CAMPO DE MARTE" tvg-logo="https://i.imgur.com/vH9XqXW.png",ESCUTA AÉREA DO SOLO DO CAMPO DE MARTE - 121.6
+https://ssl1.transmissaodigital.com:20104/121.6SOLOMARTERCB
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.MARTE.TORRE" tvg-name="TORRE CAMPO DE MARTE" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA TORRE DO CAMPO DE MARTE
+https://ssl1.transmissaodigital.com:20106/TORREMARTE133.35RCBRCB
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.CGH" tvg-name="ATIS CONGONHAS" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA AÉREA ATIS AEROPORTO CONGONHAS
+https://ssl1.transmissaodigital.com:20103/127.65ATISCGHRCB
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.GRU.ATIS" tvg-name="ATIS GUARULHOS" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA ATIS AEROPORTO GUARULHOS
+https://ssl1.transmissaodigital.com:20102/127.75ATISGRURCB
+#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.GRU.TORRE" tvg-name="TORRE GUARULHOS" tvg-logo="https://i.imgur.com/vH9XqXW.png",ESCUTA TORRE GUARULHOS
+https://ssl1.transmissaodigital.com:20105/TORREGRU135.2RCBFONIAEXCLUSIVARADIOCOMBRASIL
+#EXTINF:-1 group-title="CAMERA AO VIVO",MOSAICO TV ALEMANHA
+http://80.61.63.103:81/cam_1.cgi
+#EXTINF:-1 group-title="" tvg-chno="5",Canale 5 - VPN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=
+https://live03-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/manifest.mpd
+#EXTINF:-1 group-title="" tvg-chno="6",Italia 1 - VPN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=
+https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest.mpd
+#EXTINF:-1 group-title="Reality Show'S Live"  tvg-logo="https://it.wikipedia.org/wiki/File:Grande_Fratello_VIP.png",GRANDE FRATELLO COM VPN1 - BACKUP
+#EXTVLCOPT:http-user-agent=Firefox
+https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b7)/manifest.mpd
+#EXTINF:-1 group-title="Reality Show'S Live"  tvg-logo="https://it.wikipedia.org/wiki/File:Grande_Fratello_VIP.png",GRANDE FRATELLO COM VPN2 - BACKUP
+#EXTVLCOPT:http-user-agent=Firefox
+https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b8)/manifest.mpd
+#EXTINF:-1 group-title="Reality Show'S Live"  tvg-logo="https://it.wikipedia.org/wiki/File:Grande_Fratello_VIP.png6",GRANDE FRATELLO COM VPN3 - BACKUP
+#EXTVLCOPT:http-user-agent=Firefox
+https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b9)/manifest.mpd
+#EXTINF:-1 tvg-id="Las Estrellas" tvg-name="Las Estrellas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png" group-title="Reality Show's Live", LAS ESTRELLAS
+https://channel01.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-id="Senato Web TV 1" tvg-name="Senato Web TV 1" tvg-logo="https://webtv.senato.it/application/xmanager/projects/leg18/img/webtv/logo_senatoTV.jpg" group-title="ITALIA",Senado Italiano - CAMERA 1
+https://senato-live.morescreens.com/SENATO_1_001/1080p/chunklist.m3u8
+#EXTINF:-1 tvg-id="Senato Web TV 1" tvg-name="Senato Web TV 1" tvg-logo="https://www.radioradicale.it/sites/www.radioradicale.it/files/testata-radio-radicale-500-tiny.png" group-title="ITALIA",Camara dos Deputados - ITALIA
+https://video-ar.radioradicale.it/diretta/camera2/chunklist_w454478514.m3u8
+#EXTINF:-1 tvg-id="AuroraArte.it" status="online" tvg-logo="https://www.auroraarte.it/wp-content/uploads/2023/11/AURORA-ARTE-brand.png",Aurora Arte (480p)
+https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.BR277" tvg-name="Foz do Iguaçu - BR277" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/br277-5a5e6199dd931-5b04548e405cd.jpg",BR - 277 - Foz do Iguaçu (Sentido Ponte)
+https://video02.logicahost.com.br/portaldacidade/fozsentidopontedaamizade.stream/chunklist_w781220348.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.PONTE.BR" tvg-name="Ponte da Amizade - Brasil" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/ponte-amizade-5a5e05cf0ee38-5b04561a42b70.jpg",Ponte da Amizade - Foz (Sentido Brasil)
+https://video02.logicahost.com.br/portaldacidade/fozaduanapontedaamizade.stream/chunklist_w1164603525.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.PONTE.PY" tvg-name="Ponte da Amizade - Paraguai" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/captura-de-tela-de-2018-10-02-16-13-39-5bb3c37f1c08e.png",Ponte da Amizade - Foz (Sentido Paraguai)
+https://video02.logicahost.com.br/portaldacidade/fozpontedaamizadesentidoparaguai.stream/chunklist_w315346688.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.JAMEL" tvg-name="Goiânia - Av Jamel Cecílio" tvg-logo="https://zoevideos.net/public/uploads/thumbnail/live-1034/jamelcecilio-flamboyant.jpeg",GOIÂNIA - Av. Jamel Cecílio
+https://hunq9fz8yk.zoeweb.tv/flamboyant/flamboyant.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.MENDANHA" tvg-name="Goiânia - Morro do Mendanha" tvg-logo="https://cdn.zoeflix.com.br/storage/cameras/27a8790f-c496-4e66-aec2-6ad5b4f6f9d8.jpg",GOIÂNIA - Morro do Mendanha
+https://5a7d54e35f9d2.streamlock.net/morromendanha1/morromendanha1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.AV85" tvg-name="Goiânia - Av 85" tvg-logo="https://cdn.zoeflix.com.br/storage/cameras/855963b8-222d-4df5-9cc5-1edde67d870f.jpg",GOIÂNIA - Av. 85
+https://hunq9fz8yk.zoeweb.tv/av85/av85.stream/chunklist_w123426081.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.RUA9" tvg-name="Goiânia - Rua 9 Oeste" tvg-logo="https://i.imgur.com/7DfRiz6.png",GOIÂNIA - Rua 9 (Setor Oeste)
+https://hunq9fz8yk.zoeweb.tv/r9oeste/r9oeste.stream/chunklist_w1793116402.m3u8
+#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.RUA9" tvg-name="Goiânia - Rua 9 Oeste" tvg-logo="https://cdn.zoeflix.com.br/storage/cameras/57b7d43e-5fe5-4d9e-a504-d94cc0122ba5.jpg",GOIÂNIA - Rua 9 (Setor Oeste)
+https://5a7d54e35f9d2.streamlock.net/r9oeste/r9oeste.stream/playlist.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="400" tvg-id="Al.Jazeera.HD.ae" tvg-name="Al Jazeera Arabic" tvg-logo="https://www.aljazeera.net/images/logo_aja.png",Al Jazeera Arabic
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="410" tvg-id="Al.Arabiya.HD.ae" tvg-name="Al Arabiya" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/al-arabiya-ae.png",Al Arabiya
@@ -2787,7 +2767,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-chno="440" tvg-id="France.24.Arabic.ae" tvg-name="France 24 Arabic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/france-24-int.png",France 24 Arabic
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
-# ===== TDA / TDT (grilla nacional, ordem do line-up) =====
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/encuentro-ar.png" group-title="ARGENTINA",Encuentro 22.1 - TDA 22.1
 http://neospaxy.top:8080/8141768508294/fa788c17cffa/10008
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.AR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cine-ar-ar.png" group-title="ARGENTINA",Cine.AR 22.4 - TDA 22.4
@@ -2835,7 +2814,6 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36"}
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
-# ===== Sinais nacionais (noticias / variedades / entretenimento) =====
 #EXTINF:-1 tvg-id="TN.ar" tvg-name="TN Todo Noticias" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tn-todo-noticias-ar.png" group-title="ARGENTINA",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="América Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/america-sports-ar.png" group-title="ARGENTINA",América Sports
@@ -2867,7 +2845,6 @@ https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 http://200.50.155.180:8010/play/a0h0l/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-gourmet-ar.png" group-title="ARGENTINA",El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-# ===== Canais locais / provinciais =====
 #EXTINF:-1 tvg-id="CanaldelaCiudad.ar" tvg-name="Canal de la Ciudad" tvg-logo="https://images.open-epg.com/16782271.png" group-title="ARGENTINA",Canal de la Ciudad
 http://200.50.155.180:8010/play/a0h1t/index.m3u8
 #EXTINF:-1 tvg-name="Canal 4 Posadas" tvg-logo="https://wsrv.nl/?url=canalcuatroposadas.com.ar%2Fwp-content%2Fuploads%2F2026%2F04%2FLogo-chico-2.png&output=png&w=500" group-title="ARGENTINA",Canal 4 Posadas
@@ -2906,7 +2883,6 @@ https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 #EXTINF:-1 tvg-name="Uniteve" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n1fbX7TLjTbh-nPgXMaKf3oNIhFVInZBLXvH9Ff4bPBHM=s400-c-k-c0x00ffffff-no-rj" group-title="ARGENTINA",Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
-# ===== Radio / Musica / Outros =====
 #EXTINF:-1 tvg-name="Más FM 95.9" tvg-logo="https://graph.facebook.com/masfm959/picture?type=large" group-title="ARGENTINA",Más FM 95.9
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-name="Beats Radio" tvg-logo="https://graph.facebook.com/beatsesmusica/picture?type=large" group-title="ARGENTINA",Beats Radio
@@ -2915,15 +2891,6 @@ https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 #EXTINF:-1 tvg-name="Radio Realpolitik" tvg-logo="https://realpolitik.com.ar/uploads/cliente/touch-icons/touch-icon-192x192/20250820111234_apple-icon-180x180.png" group-title="ARGENTINA",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
-# CHILE — TV aberta de Santiago em ordem do line-up TDT: 4.1 La Red, 5.1 TV+, 5.3 UCV TV, 7.1 TVN, 9.1 Mega, 9.2 Mega 2, 11.1 Chilevisión, 13.1 Canal 13, 13.2 T13 En Vivo, 14.2 Tevex e 15.1 Enlace BPB; na sequência, notícias, o canal cultural 13C, regionais, música e o sinal internacional da TVN. T13 En Vivo entra como 13.2 do TDT; 13C não tem frequência no TDT de Santiago e por isso fica na seção de notícias/cultura.
-# Em 13/12/2026 os relays antigos da Chilevisión (181.78.88.113:9800) e do Canal 13 (15.204.246.24:8080) retornavam 403; substituídos por 186.33.57.100 (a13e e a1yh), testados em ffmpeg. Os redirects oficiais DAI respondem 200 no master, mas os segmentos .ts retornam 403, então não foram usados.
-# Adicionados em 13/12/2026: TVU e Canal 9 Bío Bío, canais regionais de TV aberta, ambos com HLS verificado e programação de hoje no EPG epg-cl.
-# Tevex corrigido para 14.2; Enlace BPB e Vía X com nomes corrigidos; logo do Mega 2 trocado por JPEG oficial da Mega. Nenhum canal de reprises de temporadas antigas.
-# Adicionados em 14/12/2026: 24 Horas (notícias, TVN) e TV Chile (sinal internacional da TVN), ambos com HLS verificado em 3 testes consecutivos (vídeo e frame) e programação de hoje nos EPGs epg-cl (24Horas.cl) e CL1 (TV.Chile.cl).
-# Adicionados em 15/12/2026: T13 En Vivo (TDT 13.2, TV aberta) e 13C (canal cultural do Canal 13). T13 En Vivo foi confirmado por frame ("T13 en vivo") e passou em 5 de 7 testes FFmpeg — oscila na abertura, mas entrega vídeo; 13C foi confirmado por frame ("Reporta 13"/"13 Cultura") e passou em quatro testes. Nenhum dos dois exibe reprises de temporadas antigas.
-# Lacunas do TDT avaliadas em 15/12/2026 e não adicionadas por falta de link público confiável: Telecanal 2.1 (o relay iptv-org recusa conexão e o site oficial responde 500) e NTV 7.2 (a página oficial não expõe HLS público). Nada foi inventado.
-# EPG: epg-cl (iptv-epg) e CL1 (epgshare01), ambos HTTPS; todos os tvg-id usados têm programação em 15/12/2026, com exceção de T13 En Vivo, que não tem ID real em nenhuma das duas fontes e por isso ficou sem tvg-id.
-# Logos em PNG ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
 #EXTINF:-1 tvg-id="LaRed.cl" tvg-name="La Red" tvg-logo="https://iptv-epg.org/images/-fj9SLlX9-HlWIE_f4xvGFc3sZDo4G4DECdxCvWSyRPTl9mavQcWnnsRRvux5ylYDqjmgFlZlC3zsj4cl1vz-zqQ_U1TCq90KxBrB90" group-title="CHILE - TV Aberta" tvg-chno="4.1",La Red
 https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-name="TV+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/TV%2B_%282018%29.png" group-title="CHILE - TV Aberta" tvg-chno="5.1",TV+
@@ -2968,13 +2935,6 @@ https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 http://45.170.130.224:8000/play/a025/index.m3u8
 #EXTINF:-1 tvg-id="TV.Chile.cl" tvg-name="TV Chile" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s16046_h15_ab.png" group-title="CHILE - Internacional",TV Chile
 https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
-# ESTADOSUNIDOS — canais dos EUA/Porto Rico, atualizada em 21/12/2026 (links, logos e EPG testados às 04:45–05:10 UTC).
-# Ordem por TV aberta (line-up TDT de Porto Rico): Telemundo Puerto Rico (WKAQ-TV 2.1), WIPR 6.1 (emissora pública/educativa), TeleOnce (WLII-DT 11.1), Mega TV (rede EUA/Porto Rico, WSBS-TV 22.1, Miami/Porto Rico) e, na sequência, as redes hispânicas de TV aberta dos EUA Estrella TV, Univision (feeds East e West), Univision KMEX Los Angeles (canal 34), Univision WGBO (Chicago), UniMás (WFUT-DT1, Nova York/Nova Jersey), UniMás KFTR 46 (Los Angeles) e América TeVé (Miami 41).
-# Alterações em 21/12/2026: os 10 canais anteriores seguem preservados e foram revalidados. Foram adicionados 2 canais relevantes do mesmo estilo (redes hispânicas de TV aberta nos EUA): Univision WGBO (Chicago, IL; HLS HTTPS oficial univisionnow.com, frame de 21/12/2026 às 05:06 UTC com a grade/logo Univision, EPG UnivisionWGBO.us com 25 programas hoje) e UniMás KFTR 46 (Los Angeles, CA; HLS HTTPS oficial univisionnow.com, frame de 05:02 UTC com o logo UniMás, EPG UniMasKFTR.us com 24 programas hoje). WAPA 4.1 (WAPA.pr) continua fora por não ter sinal público 24/7 estável (o endpoint https://wapa.hostless.app/WAPA-TV-4-1.m3u8 redireciona para token do live.field59.com válido só para boletins agendados e o espelho WAPA-TV-4-2 retorna 503); o stream alternativo http://45.5.118.231:5001/stream/41/index.m3u8 seguia exibindo conteúdo da AMC e foi descartado. Nenhum link foi inventado.
-# Testes com ffmpeg/ffprobe em 21/12/2026 (04:45–05:10 UTC): todos os 12 links atuais entregaram vídeo e tiveram frame capturado; os 2 novos também passaram em rodadas repetidas de ffprobe. Resoluções observadas: Telemundo Puerto Rico 1920x1080; WIPR 6.1 864x480; TeleOnce 1920x1080; Mega TV 640x360; Estrella TV 640x360; Univision East, Univision West, Univision KMEX Los Angeles, UniMás WFUT e os novos Univision WGBO e UniMás KFTR em 764x432; América TeVé em 1280x720/720x720/1024x576 conforme o CDN. O CDN da América TeVé (gideo.video) devolveu 5XX/timeout em algumas tentativas isoladas, mas respondeu 200 com playlist, vídeo e frame em novas tentativas; o link foi mantido com aviso de que pode exigir repetição. Nenhum canal foi removido por estar comprovadamente offline.
-# EPG: fonte HTTPS única preservada no cabeçalho (https://iptv-epg.org/files/epg-us.xml.gz), HTTP 200 em 21/12/2026. Programação de hoje (20261221) conferida nos XMLTV baixados para Telemundo.pr (17 programas), WIPR.pr (27), TeleOnce.pr (16), MEGATV.pr (30), EstrellaTV.us (26), Univision.us (24), UnivisionWest.us (23), UnivisionKMEX.us (20), UnivisionWGBO.us (25), UniMasWFUT.us (25), UniMasKFTR.us (24) e AMERICATEVE.us (36). Todos os tvg-ids usados existem no EPG e têm programas reais hoje; nenhum ID foi inventado.
-# Logos em PNG por HTTPS; todos os logos foram testados por GET e HEAD em 21/12/2026 (HTTP 200, content-type image/png e assinatura PNG válida). Os ícones do iptv-epg.org agora usam a URL direta resolvida (sem o redirecionamento antigo que retornava 404 em HEAD) para Telemundo Puerto Rico, WIPR 6.1, TeleOnce (logo oficial "tele11", conferido com o logo atual da emissora), Mega TV, Estrella TV, Univision East, Univision West, Univision KMEX Los Angeles, Univision WGBO, UniMás (WFUT), UniMás KFTR 46 e América TeVé. Sem SVG e sem imagens hospedadas em serviços de compartilhamento de imagens.
-# Fontes conferidas: https://www.telemundopr.com/ ; https://wapa.tv/envivo/ ; https://player.field59.com/v4/channel/wapa/07679d068d54d4a6b52e3a42e27aa151d502b09a ; https://player.field59.com/v4/schedule/wapa/9f91970fb55d5a5b1b18adeaf20fb8fd3f33e565 ; https://teleonce.com/ ; https://mega.tv/ ; https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8 ; https://www.estrellatv.com/ ; https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pr.m3u ; https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u ; https://live.gideo.video/americateve2/master.m3u8 ; https://www.americateve.com/ ; https://www.univision.com/ ; https://www.univisionnow.com/ ; https://iptv-epg.org/ ; https://en.wikipedia.org/wiki/WLII-DT ; https://en.wikipedia.org/wiki/Mega_TV_(American_TV_network) ; https://en.wikipedia.org/wiki/WGBO-DT ; https://en.wikipedia.org/wiki/KFTR-DT
 #EXTINF:-1 tvg-id="Telemundo.pr" tvg-name="Telemundo Puerto Rico" tvg-chno="2.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/kAEZAGE4cylHzsBE7mK8WmGR3BKMvE9gazlW9kv8JdqPKCgw5-bl5WBeSjUu6wc6oAVmRYM5qH-MbLljLyHbRdp9xx1tDXhgxOP96fIN-w" group-title="EUA",Telemundo Puerto Rico
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 #EXTINF:-1 tvg-id="WIPR.pr" tvg-name="WIPR 6.1" tvg-chno="6.1" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/50btYWbYWAPvjmA1GSpmxF7tkLrLPdJzmP4QvkWFAbLzwBFkuFGjepOo_a8dmcU-oJQcLGEDV_QlvyANueQfs-wEQrnb0Nds9xw" group-title="EUA",WIPR 6.1 (Porto Rico, TV aberta 6.1, emissora pública)
@@ -3029,16 +2989,6 @@ https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TV%20SUDOESTE%20TV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Vanguarda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/globo-br.png" group-title="TV Aberta",TV Vanguarda (Globo)
 https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
-# INDIA — canais indianos em exibição, verificados com FFmpeg em 05/12/2026.
-# Os 34 links Sun NXT anteriores respondiam 403 Forbidden (Akamai) e foram removidos; nenhum link foi inventado.
-# Substitutos públicos verificados: feeds Star/Disney+ Hotstar, Colors/YuppTV, Doordarshan (Prasar Bharati) e Sony.
-# Não há feeds públicos estáveis para Sun TV, KTV, Sun Music, Sun News, Sun Bangla, Udaya e Surya; nenhum link foi inventado. Sun Gemini foi mantido via relay público verificado.
-# Ordem: Hindi (entretenimento/filmes), Gujarati, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, notícias e canais FTA do DD.
-# EPG: IN4 (principal) e IN1 (DD Bangla, DD Saptagiri, DD Kisan e Surya Samachar), ambos em HTTPS. Todos os tvg-id têm programação em 05/12/2026.
-# Canais FTA relevantes incluídos (DD India e DD News) e complementos de estilo (Colors Cineplex, Colors Gujarati, Star Plus HD e Zee Marathi HD). Logos em PNG/WEBP por HTTPS, sem vetores e sem hospedagem de imagens bloqueada.
-# Star Plus HD e Zee Marathi HD foram adicionados em 05/12/2026; ambos decodificam vídeo e têm programação de 05/12/2026 no EPG IN4.
-# DD National foi omitido: todos os feeds públicos testados exibem o canal "Suryan National", não o DD National.
-# Fontes: https://www.hotstar.com/in/ ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://prasarbharati.gov.in/ ; https://www.sony.com/en/ ; https://epgshare01.online/
 #EXTINF:-1 tvg-id="COLORS.in" tvg-name="Colors" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/ILlLhGoA.png" tvg-language="Hindi" group-title="INDIA",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="STAR.PLUS.HD.in" tvg-name="Star Plus HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" tvg-language="Hindi" group-title="INDIA",Star Plus HD
@@ -3105,25 +3055,6 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/in
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 #EXTINF:-1 tvg-id="DD.URDU.in" tvg-name="DD Urdu" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/7aVPWwKl.png" tvg-language="Urdu" group-title="INDIA",DD Urdu
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
-# JAPÃO — revisado em 22/12/2026 às 01:47 (JST) / 21/12/2026 16:47 (UTC). Ordem conforme numeração virtual (リモコンキーID): TV aberta de Tóquio (1–9), TV aberta de Osaka (1–10), depois BS, CS, canais oficiais do Rチャンネル (ordenados pelo número oficial do Rチャンネル) e canais gratuitos/FAST.
-# EPG: as 4 fontes HTTPS existentes foram preservadas sem alteração no cabeçalho (nenhuma removida) e testadas em 22/12/2026 em navegador Chromium/Selenium headless; todas responderam HTTP 200 e forneceram XMLTV válido com programação para hoje (22/12/2026 JST). guides.xml: 250 canais, 33.035 programas, 6.424 com início em 22/12 (datas entre 19 e 28/12/2026); jcom.xml: 361 canais, 47.643 programas, 12.788 em 22/12 (19–22/12/2026); epg_ultimate.xml: 122 canais, 16.485 programas, 2.523 em 22/12 (21–28/12/2026); kai-epg.xml: 103 canais, 29.167 programas, 2.103 com início em 22/12 UTC (2.125 cobrindo o dia 22/12 JST; datas entre 13 e 27/12/2026). Todas as URLs começam com https. Observação: kai-epg.xml responde 403 a clientes HTTP simples (desafio Cloudflare) e 200 no Chromium; as demais respondem 200 tanto via HTTPS direto quanto no navegador.
-# tvg-ids: os 108 ids existem no guides.xml (nenhum id inventado) e todos os 108 têm programação para hoje (22/12/2026 JST); os títulos do horário conferem com o conteúdo observado nos streams. guides.xml é a fonte dos tvg-id abaixo; jcom.xml, epg_ultimate.xml e kai-epg.xml usam outra numeração de ids e não casam com estes canais, mas foram mantidos no cabeçalho.
-# Testes com ffmpeg em 22/12/2026 (JST): os 108 links decodificam vídeo e tiveram frame capturado; identidade conferida pelo frame, marca-d'água/logo e grade do dia. Nenhum dos 108 canais (106 existentes + 2 adicionados) estava com link offline/morto ou inválido e nenhum bloco #EXTINF está sem URL. タカラヅカ・スカイ・ステージ tem 休止 programado para a madrugada (03:03–06:59 JST, conforme o EPG), quando o stream pode exibir o aviso de receptor; J SPORTS 1–4 e NHK Eテレ também estão em 休止/teste no início da manhã conforme a grade. Fast TV NEWS, rechecado às 01:45 JST exibindo conferência de imprensa ao vivo (apesar de "番組がありません。" na grade), segue ativo/decodificável e com programação hoje, por isso foi mantido. Os 4 links mov3.co exigem o referrer https://mov3.co/ já declarado em #EXTVLCOPT. 観るたび pode exibir chamadas promocionais da própria emissora, e os canais do Rチャンネル podem exibir chamadas/ads/break entre blocos; os streams são os oficiais/online da emissora.
-# Links: os 108 links finais retornam HLS (m3u8) com #EXTM3U, sem HTML, executável ou redirecionamento suspeito (verificado por curl e ffmpeg). Os hosts de streams, logos e EPGs foram testados contra as blocklists de malware/phishing OpenPhish, StevenBlack e Phishing.Database, sem ocorrências. Os canais do Rチャンネル via Amagi redirecionam (302/307) para o CDN oficial Amagi (amagi.tv); seus segmentos usam URLs de beacon sem extensão com redirecionamento 307 para .mp4 e, no ffmpeg 8, exigem -extension_picky 0. Em testes de 22/12/2026, エンタメ～テレDEEP (rch_130) retornou HTTP 504, NEW KPOP retornou HTTP 403 e os demais canais fast.rakuten.tv retornaram HTTP 504; por isso não foram adicionados.
-# Hosts: 203.156.125.132:5002 é a borda testada e concentra 62 links diretos nesta revisão (incluindo cs21 de MONDO TV); em revisões anteriores, os links diretos daquele host e os 7 links via cdns.jp-primehome.com:8000 (cujo master HTTP 200 apontava para a borda bloqueada 67.215.237.218:5002) foram migrados para esta borda (mesmos gids/tokens), testada com ffmpeg e HTTP. Os 2 canais adicionados nesta revisão usam o CDN oficial do Rチャンネル via Amagi (cdn-uw2-prod.tsv2.amagi.tv). O TOKYO MX チャンネル usa o CDN oficial do Rチャンネル (rch01e-alive-hls.akamaized.net, mesmo host de GSTV e ウェザーニュースLiVE); 日テレNEWS, FNNプライムオンライン, MBSニュース, 共同通信News, 日テレNEWSセレクト, NewsWorld, 手塚プロダクションTV, ぷれいば！ ～ゲーム専門チャンネル～, Bloomberg TV+, FUEL TV, ユーロニュース, TOP BARÇA, [英語]Reuters 60 e 演歌・歌謡 usam o CDN oficial do Rチャンネル via Amagi (cdn-apne1/cdn-uw2-prod.tsv2.amagi.tv).
-# Logos: os 108 estão acessíveis em HTTPS, somente PNG/JPEG (sem SVG e sem hosts de imagens não oficiais como i.imgur.com), e foram conferidos visualmente contra o nome de cada canal (inclusive transparência sobre fundo claro). Logos atualizados em revisões anteriores: 日本映画専門チャンネル, 時代劇専門チャンネル e キッズステーション; logo oficial atual de 日テレジータス (https://www.gtasu.com/img/gtasulogo.jpg); ホームドラマチャンネル no ícone oficial myjcom https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-141-400x400.png. Logos oficiais do Rチャンネル adicionados em revisões anteriores para Bloomberg TV+ (114_bloombergtv.png), FUEL TV (133_fueltv.png), ユーロニュース (115_euronews.png), TOP BARÇA (120_top-barca.png), [英語]Reuters 60 (116_reuters.png) e 演歌・歌謡 (232_enka.png); em revisão anterior foram adicionados os logos oficiais do Rチャンネル para NewsWorld (113_NewsWorld_002.png) e ぷれいば！ ～ゲーム専門チャンネル～ (196_game_002.png). Nesta revisão o logo desatualizado "Jewelry GSTV" do myjcom foi substituído pelo logo oficial atual do Rチャンネル (119_gstv.png), e foram adicionados os logos oficiais do Rチャンネル para 日テレプロレス アーカイブ部 (124_ntvprowrestling.png) e that’s 80s (228_thats_80s_002.png); os demais logos foram reconferidos via leitor de imagens e estão válidos/atuais.
-# Adicionados nesta revisão (2, canais lineares gratuitos/FAST relevantes, mesmo estilo dos já presentes): 日テレプロレス アーカイブ部 (arquivo de pro wrestling da Nippon TV, tvg-id real rch_97, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/124_ntvprowrestling.png) e that’s 80s (música pop/rock dos anos 80, tvg-id real rch_105, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/228_thats_80s_002.png); frame, logo, EPG do dia/horário atual e acesso testados em 22/12/2026 (JST) — 日テレプロレス exibiu luta de arquivo coerente com o EPG (ジャンボ鶴田 vs 超世代軍) e that’s 80s exibiu o programa "Superstars Of The 80s!" anunciado no EPG; os canais do Rチャンネル podem exibir chamadas/break entre blocos.
-# Adicionados em revisão anterior (2, canais lineares gratuitos/FAST relevantes, mesmo estilo dos já presentes): NewsWorld (notícias globais 24h, tvg-id real rch_103, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/113_NewsWorld_002.png) e ぷれいば！ ～ゲーム専門チャンネル～ (games/entretenimento de games, tvg-id real rch_113, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/196_game_002.png); frame, logo, EPG do dia/horário atual e acesso testados em 21/12/2026 (JST) — NewsWorld exibiu boletim jornalístico internacional (Ticker Today) e ぷれいば！ exibiu gameplay de gerenciamento de cafeteria com avatar da Jey Channel, coerentes com a grade; os canais do Rチャンネル podem exibir chamadas/break entre blocos.
-# Adicionados em revisão anterior (2, canais lineares gratuitos/FAST relevantes, mesmo estilo dos já presentes): [英語]Reuters 60 (notícias internacionais em inglês da Reuters, tvg-id real rch_120, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/116_reuters.png) e 演歌・歌謡 (música japonesa de enka e kayōkyoku, tvg-id real rch_85, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/232_enka.png); frame, logo, EPG do dia/horário atual e acesso testados em 21/12/2026 (JST) — o frame de Reuters 60 confirmou o noticiário matinal sobre juros do BOJ e o de 演歌・歌謡 confirmou o programa 昭和の歌謡百貨店 anunciado no EPG.
-# Adicionados em revisão anterior (2, canais lineares gratuitos/FAST relevantes, mesmo estilo dos já presentes): ユーロニュース (notícias internacionais em inglês, tvg-id real rch_90, stream oficial do Rチャンネル via CDN Amagi https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/115_euronews.png) e TOP BARÇA (canal oficial do FC Barcelona, esportes/futebol, tvg-id real rch_89, stream oficial do Rチャンネル via CDN Amagi https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglishcmag-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/120_top-barca.png); frame, logo, EPG do dia/horário atual e acesso testados em 20/12/2026 (JST) — o frame de TOP BARÇA confirmou a partida FC Barcelona x Manchester City anunciada no EPG.
-# Adicionados em revisão anterior (2, canais lineares japoneses gratuitos/FAST relevantes, mesmo estilo dos já presentes): Bloomberg TV+ (notícias de negócios/finanças em inglês, tvg-id real rch_70, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01601-bloomberg-bloombergplus-hls-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/114_bloombergtv.png) e FUEL TV (esportes de ação, tvg-id real rch_64, stream oficial do Rチャンネル via CDN Amagi https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/133_fueltv.png); frame, logo, EPG do dia/horário atual e acesso testados em 20/12/2026 (JST).
-# Adicionados em revisão anterior (2, canais lineares japoneses gratuitos/FAST relevantes, mesmo estilo dos já presentes): 共同通信News (notícias 24h da Kyodo News, tvg-id real rch_56, stream oficial do Rチャンネル via CDN Amagi https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/109_kyodo_002.png) e 日テレNEWSセレクト (notícias e variedades da Nippon TV, tvg-id real rch_101, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/110_ntvnewsselect.png); frame, logo, EPG do dia/horário atual e acesso testados em 20/12/2026 (JST).
-# Adicionados em revisão anterior (2, canais lineares japoneses gratuitos/FAST relevantes, mesmo estilo dos já presentes): MBSニュース (notícias 24h da MBS毎日放送, tvg-id real rch_115, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png) e 手塚プロダクションTV (anime clássico da Tezuka Productions, tvg-id real rch_73, stream oficial do Rチャンネル via CDN Amagi https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/142_tezukapro_002.png); frame, logo, EPG do dia/horário atual e acesso testados em 19/12/2026 (JST).
-# Adicionados em revisão anterior (2, canais lineares japoneses gratuitos/FAST relevantes, mesmo estilo dos já presentes): 日テレNEWS (notícias 24h da Nippon TV, tvg-id real rch_47, stream oficial do Rチャンネル via CDN Amagi https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews_02.png) e FNNプライムオンライン (notícias 24h da Fuji TV/FNN, tvg-id real rch_108, stream oficial do Rチャンネル via CDN Amagi https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8, logo oficial https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn_002.png); frame, marca-d'água, logo, EPG do dia/horário atual e acesso testados em 19/12/2026 (JST).
-# Adicionados em revisões anteriores (2+2+2, mesmo estilo dos já presentes): ムービープラス, アニマックス, スカイA, LaLa-TV, 旅チャンネル e 釣りビジョン.
-# Adicionados em revisão anterior (2, canais lineares japoneses relevantes e disponíveis na mesma origem): ディズニージュニア (infantil, tvg-id real ディズニージュニア_jp, stream cs23) e タカラヅカ・スカイ・ステージ (entretenimento/teatro, tvg-id real タカラヅカ・スカイ・ステージ_jp, stream cs28).
-# Adicionados em revisão anterior (2, canais lineares japoneses relevantes, mesmo estilo dos já presentes e disponíveis na mesma origem): チャンネル銀河 (drama, tvg-id real チャンネル銀河_jp, stream cs29, logo oficial myjcom) e ミュージック・ジャパンTV (música, tvg-id real ミュージック・ジャパンTV_jp, stream cs06, logo oficial https://mjtv.jp/wp-content/uploads/2017/06/MusicJAPAN_logo.png); frame, logo, EPG do dia e acesso testados em 18/12/2026 (19/12 JST).
-# Adicionados em revisão anterior (2, canais lineares japoneses relevantes, mesmo estilo dos já presentes): MONDO TV (CS de variedades/entretenimento, tvg-id real MONDOTV_jp, stream cs21 na mesma borda 203.156.125.132:5002, logo oficial myjcom) e TOKYO MX チャンネル (canal linear gratuito do Rチャンネル, tvg-id real rch_92, stream oficial https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/972b41fe8a694e51a874f3693d55031f/index.m3u8, logo oficial do Rチャンネル); frame, logo, EPG do dia/horário atual e acesso testados em 19/12/2026 (JST).
 #EXTINF:-1 tvg-id="NHK東京・総合_jp" tvg-name="NHK総合" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE0-011-400x400.png" group-title="JAPÃO",NHK総合
 http://203.156.125.132:5002/gd01.m3u8?channel=zhongying&gid=gd01&token=guoziyun
 #EXTINF:-1 tvg-id="NHK東京・教育_jp" tvg-name="NHK Eテレ" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7FE1-021-400x400.png" group-title="JAPÃO",NHK Eテレ
@@ -3344,14 +3275,6 @@ https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
 https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
 #EXTINF:-1 tvg-id="FastTV_pett1" tvg-name="ペットTV" tvg-logo="https://d212zhwse9xz9.cloudfront.net/public/v2/channels/pett1/channel_logo" group-title="JAPÃO",ペットTV
 https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
-# MEXICO — canais mexicanos organizados pelo line-up da TDT (1.1 a 45.1), seguidos dos canais locais/estaduais e da TV paga.
-# Testes ffmpeg em 13/12/2026: todos os links abaixo decodificaram vídeo; os que falharam (HTTP 403) ou entregavam outro canal foram removidos ou substituídos por sinal verificado.
-# Removidos em 13/12/2026: Las Estrellas akamaized (403, duplicado do sinal Onnet), SKY Sports 1 (403), Justicia TV (o link exibia a PLURAL TV) e ESPN 3/ESPN 4 (os links exibiam programas de reforma/casa, não ESPN).
-# Substituídos em 13/12/2026: ESPN e ESPN 2 passaram para o CDN cdnbarinas.tvzamora.com, com logotipo ESPN/ESPN 2 confirmado em vídeo; Sky Sports 1 não teve sinal público verificado e saiu da lista.
-# Adicionados em 13/12/2026: UAA TV (Universidad Autónoma de Aguascalientes) e Canal 10 Durango, dois canais locais mexicanos, com logotipo oficial e vídeo verificado. A+ e Nu9ve têm EPG real (A+.mx e ElNu9ve.mx), mas não foi encontrado HLS público verificável; nada foi inventado.
-# EPG: epg-mx, epg-us e epgshare MX1, todos em HTTPS. Todos os tvg-id preenchidos existem nessas fontes e têm programação em 13/12/2026; canais sem ID compatível ficaram com tvg-id vazio em vez de um ID falso.
-# Logos: PNG, WEBP ou JPEG oficiais/atuais, servidos por HTTPS, sem SVG e sem i.imgur.com. Todos foram testados com HTTP 200.
-# Fontes: https://www.tvazteca.com/ ; https://www.lasestrellas.tv/ ; https://www.imagentv.com/ ; https://www.tvcuatro.tv/ ; https://www.televisa.com/canal5/ ; https://www.multimedios.com/ ; https://www.canalonce.mx/ ; https://www.canal14.mx/ ; https://www.ilce.edu.mx/ ; https://www.tvunam.unam.mx/ ; https://www.canal22.org.mx/ ; https://www.tvmas.mx/ ; https://www.mexiquense.mx/ ; https://www.canaldelcongreso.gob.mx/ ; https://www.uaa.mx/ ; https://www.facebook.com/uaatv.oficial/ ; https://www.facebook.com/canal10durango/ ; https://iptv-org.github.io/ ; https://epgshare01.online/ ; https://iptv-epg.org/
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="MÉXICO",Azteca Uno (TDT 1.1)
 https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
 #EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png" group-title="MÉXICO",Las Estrellas (TDT 2.1)
@@ -3384,7 +3307,6 @@ https://5ca9af4645e15.streamlock.net:443/rtv/videortv/playlist.m3u8
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalDelCongreso.mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Logo_CC_Texto_Negro.png/500px-Logo_CC_Texto_Negro.png" group-title="MÉXICO",Canal del Congreso (TDT 45.1)
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
-# --- Canais locais/estaduais ---
 #EXTINF:-1 tvg-id="" tvg-logo="https://ryta.com.mx/wp-content/uploads/2023/05/logo-1.png" group-title="MÉXICO",Canal 26 Aguascalientes (VA+, TDT 26.1)
 https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Logo_Canal_28_2020_png.png" group-title="MÉXICO",Canal 28 Nuevo León
@@ -3457,7 +3379,6 @@ https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://iptv-epg.org/images/pBgXgzgBBKEJZ1BJmHkzqrAmehH9AHhYMJnU0ILxr_x3gOr8WU5RdgCoMRjvPKMh0j_aAJOzgeq4zL9iust_GDXN22vaa0f2dbR4Odn6daTMDxuSFFWhog" group-title="MÉXICO",Mexiquense TV 2
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
-# --- Notícias, internacional e TV paga ---
 #EXTINF:-1 tvg-id="adn40.mx" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/adn-noticias-mx.png" group-title="MÉXICO",ADN40 (notícias)
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:-1 tvg-id="MilenioTV.mx" tvg-logo="https://iptv-epg.org/images/2eGmh8SKNh4f8rZnFsple8cQaAVwddRPA0AeJI25ocb4yFfrwTSqJG_nlpGVxt97qSgUl9NSpdVYUy9ep3cVQVTISbtkiQRed9AN1p9MxM73KA" group-title="MÉXICO",Milenio Televisión
@@ -3528,13 +3449,6 @@ http://38.250.174.39:8199/play/a01a/index.m3u8
 http://186.33.57.100:8000/play/a1t9/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntsports-premium-cl.png" group-title="MÉXICO",TNT Sports Premium Chile
 http://181.78.79.131:8000/play/a0q9
-# NEWS WORLD — feeds oficiais dos EUA, revisados em 04/12/2026.
-# Ordem: governo dos EUA (Casa Branca, Capitólio, Pentágono) e depois as redes nacionais de notícias (ABC, CBS, NBC, Bloomberg TV, Newsmax TV, Scripps News e Cheddar News).
-# EPG preservado: EPGFULL (WhiteHouse.us, USCapitol.us, Pentagon.us, ABCNewsLive.us, NBCNewsNow.us) + US2 (CBS.News.National.Stream.us2, Bloomberg.HD.us2, Newsmax.TV.HD.us2, Scripps.News.us2, Cheddar.us2). Todos com programação em 04/12/2026.
-# Adicionados Scripps News (feed público OTA/Fast, frame confere com o selo Scripps News) e Cheddar News (feed público; a grade NYC Revealed confere com o Cheddar.us2): gratuitos e sem login.
-# Testes ffmpeg em 04/12/2026: os 10 links decodificam vídeo; frames conferidos (Casa Branca, Capitólio, Pentágono/Department of War, ABC News Live, CBS News 24/7, NBC News Now, Bloomberg TV, Newsmax TV, Scripps News e Cheddar News).
-# Logos atuais servidos em formatos raster PNG/JPG/WEBP, sem vetores e sem hospedagem de imagens bloqueada.
-# Fontes: https://www.whitehouse.gov/live/ ; https://www.senate.gov/ ; https://www.defense.gov/ ; https://abcnews.go.com/Live ; https://www.cbsnews.com/live/ ; https://www.nbcnews.com/now ; https://www.bloomberg.com/live/us ; https://www.newsmax.com/live/ ; https://www.scrippsnews.com/live ; https://www.cheddar.com/
 #EXTINF:-1 tvg-id="WhiteHouse.us" tvg-name="The White House" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_White_House_%28USA%29_2025.png" group-title="NEWS WORLD",WHITE HOUSE
 https://d3r7ms2cd6ecbc.cloudfront.net/out/v1/302f9e67d0524c55a01f2aece2e77872/index.m3u8
 #EXTINF:-1 tvg-id="USCapitol.us" tvg-name="US Capitol Cam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/500px-United_States_Capitol_-_west_front.jpg" group-title="NEWS WORLD",CAPITOLIO EUA
@@ -3561,8 +3475,6 @@ https://183.giatvcdn.com/ssh101/ssh101/minitv/chunks.m3u8
 https://redirector.rudo.video/hls/ghcl/playlist.m3u8
 #EXTINF:-1 tvg-id="Rede.Vida.br" tvg-logo="https://redevida.com.br/wp-content/uploads/2024/07/logo-redevida.png.webp" group-title="REDE VIDA",Rede Vida
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
-#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-chno="1.1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png" group-title="REALITY",Azteca Uno (México, TV aberta 1.1) - La Granja VIP (na grade de hoje)
-https://streaming.onnethn.com/AZTECA_UNO/playlist.m3u8
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-chno="4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/tvi-pt.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars (06/09 a 31/12/2026)
 https://video-auth7.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjA4OjI2IEFNJmhhc2hfdmFsdWU9RmxOMi9HL2hvU3hDcDE2Rk13N3NoUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWI3MWE0N2NiLTA0YWItNGUwZi1hMzQwLTBkMjlkYWQzYmQwNg==
 #EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-name="TVI Reality" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/tvi-reality-pt.png" group-title="REALITY",TVI Reality (Portugal) - Big Brother All Stars, sinal 24 horas da casa (Direto, até 31/12/2026)
@@ -3603,26 +3515,12 @@ https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="MTV.ar" tvg-name="MTV Latinoamérica" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/mtv-ar.png" group-title="REALITY",MTV Latinoamérica (América Latina) - reality/entretenimento
 https://streaming.onnethn.com/MTV/playlist.m3u8
-# UNI — TV Universal (Igreja Universal do Reino de Deus) e emissoras religiosas de TV aberta no Brasil.
-# TV Universal fica com tvg-id vazio porque não há identificador real desse sinal nas fontes BR1/BR2. As entradas "Universal.TV.br", "Universal.Channel.br" e "Studio.Universal.br" são do canal pago Universal TV, da NBCUniversal, e não do sinal da IURD; por isso não foram usadas. Nenhum ID foi inventado.
-# Adicionados em 13/12/2026: TV Aparecida e Rede Vida, duas emissoras religiosas de TV aberta, com HLS HTTPS verificado com FFmpeg e programação de hoje no EPG.
-# Ordem: TV Universal (sinal da igreja) e, na sequência, as duas TVs abertas religiosas. Não há line-up de TDT no Brasil, então a ordenação é por relevância para o tema.
-# EPG: BR1 e BR2 (epgshare01), ambos em HTTPS. Os tvg-id TV.Aparecida.(aberta).br e Rede.Vida.br têm programação em 13/12/2026.
-# Testes ffmpeg em 13/12/2026: os 3 links decodificaram vídeo e áudio — TV Universal 640x360, TV Aparecida 1920x1080 e Rede Vida 1280x720.
-# Logos oficiais em PNG/JPEG por HTTPS; sem SVG e sem hospedagem de imagens bloqueada. O logo da TV Universal é a marca oficial da Igreja Universal, sua mantenedora, pois não foi localizado um asset isolado "TV Universal" acessível.
-# Fontes: https://www.universal.org/ ; https://www.univervideo.com/ ; https://a12.com/tv/ ; https://www.redevida.com.br/ ; https://iptv-org.github.io/ ; https://epgshare01.online/
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal" group-title="RELIGIOSOS", UNIVERSAL AO VIVO
 https://index.akamaized.net/hls/live/2098925/templo/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal" tvg-logo="https://www.universal.org/wp-content/themes/portaluniversal-child/resources/assets/images/logo-universal.png" group-title="RELIGIOSOS",TV Universal (Brasil) - Igreja Universal
 https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/chunklist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Universal" tvg-logo="https://www.universal.org/wp-content/themes/portaluniversal-child/resources/assets/images/logo-universal.png" group-title="RELIGIOSOS",TV Universal (Brasil) - Igreja Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist.m3u8
-# URUGUAY — revisado em 05/12/2026. Ordem conforme line-up virtual da TDT uruguaia (ISDB-Tb): 4.1, 5.1, 6.1, 10.1, 12.1. Canais sem número virtual na TDT ficam no fim da lista.
-# EPG: somente epgshare01 UY1 (HTTPS; baixado com gzip íntegro). IDs reais com programação em 05/12/2026: [MONTTV].Canal.4.uy (14 programas), [CXB10].CANAL.10.uy (21), [TELED].TELEDOCE.uy (21) e [TVCIUD].Tv.Ciudad.uy (23). Teledoce e TV Ciudad têm EPG, mas não foi encontrado HLS público estável (token assinado/geobloqueio); por isso não entram. Canal Más, Canal ALMA, TV Universal Uruguay e Canal Once (Maldonado) não possuem ID real neste XMLTV: tvg-id vazio de propósito, sem invenção.
-# Testes com ffmpeg em 05/12/2026: todos os links abaixo decodificam vídeo. Canal 4 (TDT 4.1) confere com o logo "4" e o programa "Vamo Arriba"; Canal 10 (TDT 10.1) exibe Gran Hermano; Canal Once (Maldonado) é o sinal oficial de canal11.uy. "Canal 8 Salto" (VERA 2s6nr) foi descartado: "La señal no está disponible en este momento". Canal 5 da API Antel (2s6nd) está geo-bloqueado ("SOLOUY"). Nenhum link foi inventado.
-# Canal 4 usa mirror HTTP público (a rota oficial Antel é restrita); Canal 10 usa o CDN já testado; Canal Once usa o HLS oficial do site. Nenhum link atual depende de token Antel/VERA.
-# Identidade conferida antes dos nomes: títulos oficiais da API Antel (2s6r2=TV CIUDAD, 2s6pw=Cardinal TV, 2s6r5=33 TV) e OCR/títulos dos sites oficiais dos demais. "TV Universal Uruguay" é o canal local universal.org.uy (NÃO é a Universal TV da NBC, por isso não recebeu o tvg-id Universal.HD.uy). Nenhum stream rotulado como Telefe transmitindo America foi encontrado.
-# Logos: oficiais e atualizados — site oficial de cada emissora e o canal oficial do Canal 10 no YouTube, em PNG ou JPEG.
 #EXTINF:-1 tvg-id="[MONTTV].Canal.4.uy" tvg-name="Canal 4 Uruguay" tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="URUGUAY - TV Aberta",Canal 4 Uruguay (TDT 4.1)
 http://186.33.57.100:8000/play/a2s8/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal Más" tvg-logo="https://canalmasuruguay.com/assets/logo.png?v=20261125" group-title="URUGUAY - TV Aberta",Canal Más
@@ -3633,18 +3531,6 @@ https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 https://stream.universal.org.uy/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal Once" tvg-logo="https://canal11.uy/static/img/apple-touch-icon.png?v=db95db1f90" group-title="URUGUAY - TV Aberta",Canal Once (Maldonado)
 https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
-# VENEZUELA — revisada em 19/12/2026 (revalidação completa com ffprobe/ffmpeg, captura de frames, logos e EPG conferidos em 19/12/2026 às 10:40 UTC). Ordem conforme o line-up da TDT venezuelana (ISDB-Tb, canais 22 a 25) publicado em "Televisión digital terrestre en Venezuela", seguida das emissoras privadas de TV aberta e dos canais regionais/de cabo.
-# TDT (ordem do line-up): 22.1 VTV, 22.2 Telesur, 22.4 RT en Español, 23.1 TVes, 23.2 TLT, 23.6 Canal I, 24.1 ShowVen TV, 24.2 CGTN-Español, 25.1 ViVe, 25.4 ANTV, 25.5 TV FANB, 25.6 Globovisión. Sem sinal público verificado em 18-19/12/2026, por isso fora da lista: 22.3 HispanTV, 23.3 Meridiano TV, 24.3 123TV, 24.4 ConCiencia TV, 24.5 Ávila TV e 25.3 Colombeia. Os links públicos testados para 123TV (a0lb) e Colombeia (a0la) exibem VTV Deportes nos frames, não essas emissoras, e por isso não entram.
-# Fora da TDT desde 2024-2026: Televen (removida em 09/10/2024) e Venevisión (removida em 29/01/2026); ambas seguem como TV aberta e entram depois do bloco da TDT, junto com Vale TV. A Televisora de Oriente (TVO), TV aberta regional de Nueva Esparta, entra no bloco regional.
-# Canais adicionados em 17/12/2026 e reconfirmados em 18/12/2026: Canal I (TDT 23.6), validado em https://streaming.canal-i.com/canal-i/live/primary/720.m3u8 (720p, frame com "Grand Slam Internacional" e selo REDIFUSIÓN) com o ID real CANALI.ve; TLT (La Tele Tuya, TDT 23.2), confirmado por frames com o logo TLT em http://200.59.191.177:8000/play/a0ll/index.m3u8 e com o ID real TLT.ve; Televisora de Oriente/TVO (TV aberta regional), validado em https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8 (720x406, frame com o logo TVO real), sem ID no XMLTV open-epg; TAM TV (Televisora Andina de Mérida, https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8, 720p, frame com o logo TAM) e TRT (Televisora Regional del Táchira, https://vcp12.myplaytv.com/trt/trt/playlist.m3u8, 720p, frame com o logo TRT), ambos com logos oficiais em PNG e tvg-id vazio porque não há ID deles no XMLTV open-epg. Na limpeza anterior, o código a0la antes rotulado como Colombeia exibia VTV Deportes e foi removido.
-# Acrescentados em 18/12/2026 (TV aberta regional): TVS (Aragua, Grupo Sindoni; a página oficial https://www.lorini.net/tvs/ embute o sinal https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8, 1080p, frame com o logo TVS, logo oficial PNG em lorini.net) e Canal 21 Táchira (Táchira; a página oficial https://canal21tachira.com/ embute o sinal https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8, 720p, frame com o logo "21", logo oficial PNG em canal21tachira.com). Ambos ficam com tvg-id vazio porque não há ID deles no XMLTV open-epg, sem invenção.
-# Acrescentados em 18/12/2026 (priorizando TV aberta): PortuTV - Portuguesa Televisión (Araure/Acarigua, estado Portuguesa; canal de televisão abierta venezolano; sinal oficial https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8 embutido na página oficial https://portutv.com/, 1920x1080, frames de 18-19/12/2026 com o logo PortuTV; logo oficial PNG em portutv.com) e Teleguarico Canal 45 (canal regional de Guárico; https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8, 1280x720, frames de 18/12/2026 com o logo TELEGUARICO CANAL 45; logo JPEG oficial do canal no YouTube). Ambos foram adicionados com tvg-id vazio porque não há ID deles no XMLTV open-epg, sem invenção; o Teleguarico foi removido na revisão de 19/12/2026 após o link oficial retornar HTTP 404.
-# Acrescentados em 19/12/2026 (2 canais de TV aberta regional, com frames e logos oficiais conferidos): Catatumbo TV (Zulia, TV aberta regional da Corporación Catatumbo/PDVSA; sinal https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8, decodificado em 19/12/2026 com frame exibindo o logo CTV; logo oficial PNG de https://catatumbo.tv/) e Telecentro - Canal 11 (Barquisimeto, estado Lara, TV aberta regional; sinal https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8, decodificado em 19/12/2026 com frame exibindo o logo "Tele centro."; avatar oficial JPEG do canal "Telecentro Oficial" no YouTube, https://www.youtube.com/channel/UCplpxyBDb1gijUSaTJR45WA). Ambos com tvg-id vazio porque não há ID deles no XMLTV open-epg, sem invenção.
-# Testes com ffprobe/ffmpeg em 18-19/12/2026 (revalidação final às 10:40 UTC de 19/12/2026): as 28 entradas decodificaram vídeo e conferiram com a emissora (VTV, Telesur, RT en Español, TVes, TLT, ShowVen, CGTN Español, ViVe, ANTV, TV FANB, Globovisión, Venevisión, Televen, Vale TV, Vepaco, TVO, Promar, TeleAragua, Guaro, Latina, Canal I, TAM TV, TRT, TVS, Canal 21 Táchira, PortuTV, Catatumbo TV e Telecentro; logos e/ou marcas d'água vistos nos frames; Vale TV exibiu a marca VALETV, Vepaco o "V" laranja, TVS o logo TVS, Canal 21 Táchira o logo "21", PortuTV o logo PortuTV, Catatumbo TV o logo CTV e Telecentro o logo "Tele centro."; TVes usa mpeg2video 720x480). O sinal da TVes exibia o selo "REDIFUSIÓN" durante o teste, igual ao Canal I, mas o link é listado como TVes pelo iptv-org e pelo Free-TV. Globovisión e Vale TV usam o CDN streamlock, que oscila; ambos responderam nos testes de 19/12/2026.
-# Offline/indisponíveis nos testes de 17-19/12/2026, por isso fora da lista (sem link inventado): Teleguarico Canal 45 (https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8 retornou HTTP 404 em 19/12/2026 e foi removido), HispanTV (cdnlive.presstv.ir e live.presstv.ir não resolvem), Meridiano TV (181.78.8.199/play/a0fr devolve 404), 123TV (o link público a0lb decodifica, mas exibe VTV Deportes — espelho de outra emissora), Colombeia (o código a0la também exibe VTV Deportes; nenhum sinal público genuíno encontrado), ConCiencia TV (barras de cor/404), Ávila TV (sem HLS público válido) e TV Oasis Monay (live.teve.pro não respondeu). Também falharam em 19/12/2026: TV Andes (404), Norteña TV e Barinas TV (erro de I/O), Monagas Visión (404), Onza TV (403), Alcance TV (timeout), TV Oasis (404/timeout) e HispanTV (DNS). TV FANB, ViVe e CGTN-Español seguem reconfirmados com sinal válido; TLT foi localizada em a0ll no mesmo servidor público.
-# EPG: o cabeçalho mantém as fontes que já existiam no repositório (EPGVE.xml.gz e https://www.open-epg.com/files/venezuela.xml.gz), ambas HTTPS e separadas por vírgula. O EPGVE.xml.gz está retornando 404 (arquivo não existe mais na branch main; conferido em 19/12/2026), então o open-epg é a fonte efetiva da grade, com programação em 19/12/2026 (XMLTV baixado e conferido para a data 20261219).
-# IDs usados são os IDs reais do XMLTV open-epg (VTV.ve, TELESUR.ve, RUSSIATODAY.ve, TVES.ve, TLT.ve, CANALI.ve, SHOWVENTV.ve, CGTNESPANOL.ve, VIVETV.ve, ANTV.ve, FANBTV.ve, GLOBOVISION.ve, VENEVISION.ve, TELEVEN.ve, VALETV.ve, VEPACOTV.ve), todos com programas em 19/12/2026. TVO, Promar TV, TeleAragua, Guaro TV, Latina TV, TAM TV, TRT, TVS, Canal 21 Táchira, PortuTV, Catatumbo TV e Telecentro não têm ID nesse XMLTV e ficam com tvg-id vazio, sem invenção.
-# Logos oficiais/atuais em PNG ou JPEG por HTTPS; nenhum vetor SVG e nenhuma imagem do Imgur. Todos os logos desta lista foram testados por HTTP em 19/12/2026 às 10:40 UTC (todos 200, PNG ou JPEG; o JPEG da RT responde com compressão gzip e decodifica como JPEG 1024x576 com --compressed). Os bitmaps do Wikimedia são servidos via https://wsrv.nl/ a partir do arquivo PNG/WEBP original (sem vetor). Os logos oficiais de TAM TV, TRT, TVS, Canal 21 Táchira, PortuTV, Catatumbo TV e Telecentro vêm dos respectivos sites/canais oficiais (PNG/JPEG); os logos oficiais de TVO (https://tvotv.tv/wp-content/uploads/2022/09/logotvo.png) e Catatumbo TV (https://catatumbo.tv/wp-content/uploads/2022/09/logocatatumbo.png) responderam HTTP 200 como PNG válidos (1204x379 e 364x118) nesta revalidação.
 #EXTINF:-1 tvg-id="VTV.ve" tvg-name="VTV" tvg-chno="22.1" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Faf%2FVTV_logo.PNG" group-title="VENEZUELA - TDT",Venezolana de Televisión (TDT 22.1)
 https://cdnbarinas.tvzamora.com/vtv/index.m3u8
 #EXTINF:-1 tvg-id="TELESUR.ve" tvg-name="Telesur" tvg-chno="22.2" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F82%2FTeleSUR.png" group-title="VENEZUELA - TDT",Telesur (TDT 22.2)
@@ -3830,20 +3716,6 @@ https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a
 https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
 #EXTINF:-1 tvg-id="Fox.Business.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.jpg" group-title="NEWS WORLD",Fox Business
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
-# UMA — Big Brother / Gran Hermano: edições em exibição e estreias anunciadas, conforme o panorama de 04/12/2026 do bbb.txt.
-# Em exibição: México (La Granja VIP 2, Azteca Uno), Portugal (Big Brother All Stars, TVI/TVI Reality; TVI Internacional; V+TVI), Índia (Bigg Boss Hindi 20, Colors e feed 24h Colors MENA; Telugu 10, Star Maa; Kannada 13, Colors Kannada; Bangla 3, Star Jalsha; Malayalam 8, Asianet; Tamil 10, Star Vijay) e Uruguai (Gran Hermano Uruguay 24/7).
-# Itália: o Grande Fratello VIP 9 terminou em 30/11/2026. O Canale 5 foi removido para não exibir reprises da temporada encerrada; o EPG IT1 permanece no cabeçalho por regra do job, mas não é usado por nenhum canal atual.
-# Austrália: Big Brother 17 está em exibição na Network 10, mas o sinal DAI/10 Play falhou na chave AES e no carregamento dos segmentos; o link rotulado "10 Bold" na lista iptv-org exibiu o sinal PBS Kids e foi descartado. Como não há sinal público do canal do programa, entram as emissoras públicas ABC TV, ABC Entertains e ABC News, verificadas com FFmpeg; nenhum link foi inventado.
-# Finlândia: Big Brother 2026 estreia em 27/12/2026 na MTV3. MTV3 (FTA, TDT 3), Liv (lifestyle/reality), JIM (FTA, canal irmão da MTV3, reality/documentário) e Nelonen (FTA, reality/entretenimento) foram verificados com FFmpeg e entram no bloco final.
-# Espanha (GH VIP 9, Telecinco/Divinity) e Filipinas (PBB Collab 3.0, GMA/ABS-CBN) seguem em exibição, mas os HLS públicos verificáveis da Telecinco/Divinity exigem login, geobloqueio ou DRM. Na Espanha entram canais públicos verificados (La 2, Canal Sur Andalucía, Telemadrid e 24h), sem alegar que exibem o GH; nenhum link foi inventado.
-# Chile: o Gran Hermano 3 ainda não estreou. A Chilevisión (TDT 11) entra como emissora do programa, sem feed 24h; o stream público testado é um mirror HTTP, pois a rota oficial HTTPS bloqueia fora do Chile.
-# Ordem: México (TDT 1.1), Portugal (TDT 4 e canais da TVI), Finlândia (TDT 3, Liv, JIM e Nelonen), Chile (TDT 11), Índia (sem numeração TDT nacional), Espanha e Austrália (emissoras públicas) e feeds 24h no fim.
-# EPG: IT1, PT1, MX1, IN4, CL1, FI1, ES1 e AU1. Os IDs Canal.Azteca.Uno.mx, TVI.HD.pt, TVI.Reality.HD.pt, TVI.Internacional.pt, V+TVI.pt, COLORS.HD.in, STAR.MAA.HD.in, COLORS.KANNADA.HD.in, STAR.JALSHA.HD.in, ASIANET.HD.in, VIJAY.HD.in, Canal.Chilevisión.(CHV).cl, MTV3.fi, Liv.fi, JIM.fi, Nelonen.fi, La.2.es, Canal.Sur.Andalucía.es, Telemadrid.es, Canal.24.horas.es, ABCSydney.au, ABCEntertainsSydney.au e ABCNewsSydney.au têm programação em 05-06/12/2026.
-# Bigg Boss Hindi 20 (24h) usa o feed Colors MENA e fica com tvg-id vazio porque não há ID real de EPG para esse feed 24h; a grade correta de Bigg Boss Hindi 20 fica no canal Colors, associado a COLORS.HD.in.
-# Testes ffmpeg em 05/12/2026: Azteca Uno, TVI, TVI Reality, TVI Internacional, V+TVI, MTV3, Liv, JIM, Nelonen, Star Maa, Colors Kannada, Star Jalsha, Asianet, Star Vijay, Colors, Chilevisión, Bigg Boss Hindi 20 (24h) e Gran Hermano Uruguay 24/7 decodificam vídeo. Colors exibiu "Bigg Boss", V+TVI exibiu "Inspector Max", Chilevisión exibiu "Primer Plano", MTV3 exibiu publicidade finlandesa, a grade da Liv inclui "MasterChef Australia", o JIM exibiu publicidade finlandesa e o Nelonen exibiu "Amazing Race Suomi".
-# Testes ffprobe em 06/12/2026 (bloco Espanha/Austrália): La 2 720p, Canal Sur Andalucía 1080p, Telemadrid 360p, 24h 540p, ABC TV, ABC Entertains e ABC News 576p decodificam vídeo e áudio. Nenhuma dessas emissoras foi apresentada como transmissão do GH VIP 9 ou do Big Brother 17; os canais oficiais do programa seguem inacessíveis por login, geobloqueio, DRM ou chave AES.
-# Logos oficiais/atuais em PNG, WEBP ou JPEG, servidos por HTTPS; sem vetores e sem hospedagem de imagens bloqueada.
-# Fontes: https://tviplayer.iol.pt/direto/tvi ; https://tviplayer.iol.pt/direto/tvireality ; https://tviplayer.iol.pt/direto/tviinternacional ; https://tviplayer.iol.pt/direto/vmaistvi ; https://github.com/thomraider12/canaistvpt ; https://www.colors.tv/ ; https://www.yupptv.com/ ; https://www.canal10.com.uy/contenidos/gran-hermano-uruguay.html ; https://www.tvazteca.com/aztecauno/ ; https://www.hotstar.com/in/tv/star-maa ; https://www.hotstar.com/in/tv/colors-kannada ; https://www.hotstar.com/in/tv/star-jalsha ; https://www.hotstar.com/in/tv/asianet ; https://www.hotstar.com/in/tv/star-vijay ; https://www.chilevision.cl/ ; https://www.mtv.fi/ ; https://www.jimtv.fi/ ; https://www.nelonen.fi/ ; https://www.tvkaista.net/ ; https://www.rtve.es/ ; https://www.canalsur.es/ ; https://www.telemadrid.es/ ; https://www.abc.net.au/ ; https://epgshare01.online/
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Azteca Uno" tvg-logo="https://www.tvazteca.com/pf/resources/images/uno/aztecauno.webp?d=182&mxId=00000000" group-title="REALITY",Azteca Uno (México, TDT 1.1) - La Granja VIP 2
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-name="TVI" tvg-logo="https://cdn.iol.pt/img/logostvi/preto/tvi.png" group-title="REALITY",TVI (Portugal, TDT 4) - Big Brother All Stars
@@ -3888,7 +3760,7 @@ https://183.giatvcdn.com/giatv/ssh101/minitv/playlist.m3u8
 http://streaming.sattvgo.com.br/GLOBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="GloboSP.br" tvg-name="Globo SP" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/01rjJoLdzu5R2q7G59AXz3Zs8JGtCDJHabPPPUbB0HeV_Du_5efYc-6ikeblWxI6HLefQpkWzA8b9j9DG9S80PeB_DaLt3GG4EpGR7RdiMc" group-title="TV Aberta",Globo SP
 https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
-#EXTINF:-1 tvg-id="GloboBrasil.br" tvg-name="Globo Brasília" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/chPC0al374ZMvPrbvU0_d_NK2mEQ76lHLnC5fSuAXU11aDqBf6pW6ZOhOYLv6OuIPlswKle3bw38E4-lGMYUUXLNT75465vKeTQRv8tQsaOaNW4X" group-title="TV Aberta",Globo Brasília 
+#EXTINF:-1 tvg-id="GloboBrasil.br" tvg-name="Globo Brasília" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/chPC0al374ZMvPrbvU0_d_NK2mEQ76lHLnC5fSuAXU11aDqBf6pW6ZOhOYLv6OuIPlswKle3bw38E4-lGMYUUXLNT75465vKeTQRv8tQsaOaNW4X" group-title="TV Aberta",Globo Brasília
 http://79.127.238.228:14173
 #EXTINF:-1 tvg-id="GloboRJ.br" tvg-name="Globo RJ" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/yhlQR-JexZmMl01lpndH3Hw_gD_7d-oJVvMz3bHuaeWf6IeJ-JdR2mfBLYzu5B_mT_p1SE3wAUlUCrHhaGK5wWSqFIpTKTuPAq4dNY7P9w8" group-title="TV Aberta",Globo RJ
 https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
@@ -3896,7 +3768,7 @@ https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/TV%20Anhanguera%20TV/index.m3u8
 #EXTINF:-1 tvg-id="GloboSP.br" tvg-name="EPTV Campinas" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/g6U1Mbe-Sj8l5DiF_lvJMFvRTy7xzfbETePg-Aua58H0bYF_xTXLl2M8kqkca5g7zx8bHKm_1UjXvqlAqp9QYzvKMHIXD5e3YUZxlmhwKBE1XM9rLw" group-title="TV Aberta",EPTV Campinas
 https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
-#EXTINF:-1 tvg-id="GloboSP.br" tvg-name="EPTV Ribeirão Preto" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/Hi2yrZ8_5kqXRJvgije3vYBnOJaqNai_Y9mwepn0bz_Uc0IpRERgBbK7Z7SaGnOoYfxoIN9Y-tBZyzs3A2xSDqGD61oxJYdzrXcYDEp1i9gKHgW6X-w7LrgD" group-title="TV Aberta",EPTV Ribeirão Preto 
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-name="EPTV Ribeirão Preto" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/Hi2yrZ8_5kqXRJvgije3vYBnOJaqNai_Y9mwepn0bz_Uc0IpRERgBbK7Z7SaGnOoYfxoIN9Y-tBZyzs3A2xSDqGD61oxJYdzrXcYDEp1i9gKHgW6X-w7LrgD" group-title="TV Aberta",EPTV Ribeirão Preto
 https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
 #EXTINF:-1 tvg-id="GloboSP.br" tvg-name="TV Tribuna Santos" tvg-logo="https://iptv-epg.org/images/9a1158154dfa42caddbd0694a4e9bdc8/DbfrTBSzgzZEZwedmTkugKxEyaBYaxKJMfJ6kG4mH6ShUa1PBJuwAhh7bNlTk8v31RtBrlrNbFT0IZfoVS1157kxiTnYzsAd83VBZsEZmFAhs9GSHGcyEg" group-title="TV Aberta",TV Tribuna Santos
 https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
@@ -4844,7 +4716,6 @@ https://amg00793-amg00793c17-samsung-it-4577.playouts.now.amagi.tv/playlist/amg0
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/h24_supertennix/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662801274Logo-Rai3.png" group-title="Italia",🇮🇹 ●| Rai 3ᴴᴰ
 https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
-https://ilglobotv-live.akamaized.net/channels/RAIPremium/Live.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="Italia",🇮🇹 ●| Rai 3ᴴᴰ
 https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
 #EXTINF:-1 group-title="Italia" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXVXt3VDY_PsEyHlFke-s5Vm60g4r9YCv62xXDtKkFj8vv1G21AtuCqCPXHyw&s",Telefoggia (480p) [Not 24/7]
@@ -6757,7 +6628,7 @@ https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary_300.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-id="CNN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/512px-CNN.svg.png",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1 group-title="NEWS WORLD" tvg-id="CNN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/512px-CNN.svg.png",CNN SERVIÇO 
+#EXTINF:-1 group-title="NEWS WORLD" tvg-id="CNN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/512px-CNN.svg.png",CNN SERVIÇO
 https://newsource-live.warnermediacdn.com/hls/live/2005450/intl01/master.m3u8
 #EXTINF:-1 group-title="NEWS WORLD" tvg-id="CNN.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/512px-CNN.svg.png",CNN SERVIÇO 2
 https://newsource-live.warnermediacdn.com/hls/live/2005451/intl02/master.m3u8
@@ -8332,7 +8203,7 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/dash/nonuk/dash_l
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/dash/nonuk/dash_low/ak/bbc_radio_four_extra.mpd
 #EXTINF:-1 tvg-chno="709" tvg-id="BBCRadioAsianNetwork.uk" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcasiannet-epg.png" group-title="Radio",BBC Radio Asian Network
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/dash/nonuk/dash_low/ak/bbc_asian_network.mpd
-#EXTINF:-1 tvg-chno="710" tvg-id="BBCRadioWorldService.uk" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcws-epg.png" group-title="Radio",BBC World Service 
+#EXTINF:-1 tvg-chno="710" tvg-id="BBCRadioWorldService.uk" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcws-epg.png" group-title="Radio",BBC World Service
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/dash/nonuk/dash_low/ak/bbc_world_service.mpd
 #EXTINF:-1 tvg-chno="720-1" tvg-id="BBCRadioHW.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/BBC_Hereford_%26_Worcester_2022.svg/1280px-BBC_Hereford_%26_Worcester_2022.svg.png" group-title="Radio",BBC Radio Hereford and Worcester
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_radio_hereford_worcester.m3u8
@@ -8354,7 +8225,7 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/a
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_radio_sussex.m3u8
 #EXTINF:-1 tvg-chno="720-10" tvg-id="BBCRadioYork.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/BBC_Radio_York_2022.svg/1280px-BBC_Radio_York_2022.svg.png" group-title="Radio",BBC Radio York
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_radio_york.m3u8
-#EXTINF:-1 tvg-chno="720-11" tvg-id="BBCRadioThreeCounties.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/BBC_Three_Counties_Radio_2022.svg/1280px-BBC_Three_Counties_Radio_2022.svg.png" group-title="Radio",BBC Radio Three Counties 
+#EXTINF:-1 tvg-chno="720-11" tvg-id="BBCRadioThreeCounties.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/BBC_Three_Counties_Radio_2022.svg/1280px-BBC_Three_Counties_Radio_2022.svg.png" group-title="Radio",BBC Radio Three Counties
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_three_counties_radio.m3u8
 #EXTINF:-1 tvg-chno="735-1" tvg-id="BBCRadioGloucestershire.uk" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcglos-epg.png" group-title="Radio",BBC Radio Gloucestershire
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_radio_gloucestershire.m3u8
@@ -8460,7 +8331,7 @@ http://170.83.16.50/NHK_WORLD/index.m3u8
 https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno="806" tvg-id="KissTVUK.uk" group-title="Music" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/kiss-tv-uk.png",Kiss TV
 https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,kiss-alldev.m3u8?spotxc1=195996&spotxc2=190878&yo.up=https://boxtv.secure.footprint.net/kiss/
-#EXTINF:-1 tvg-chno="808" tvg-id="BloombergTVEurope.uk" status="timeout",Bloomberg 
+#EXTINF:-1 tvg-chno="808" tvg-id="BloombergTVEurope.uk" status="timeout",Bloomberg
 https://bloomberg-bloomberg-1-ie.samsung.wurl.com/manifest/playlist.m3u8
 #EXTINF:-1 tvg-chno="809" tvg-id="Kerrang.uk" group-title="Music" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/kerrang-tv-uk.png",Kerrang! TV
 https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,kerrang-alldev.m3u8?yo.up=http://boxtv-origin-elb.cds1.yospace.com/uploads/kerrang/
@@ -8482,7 +8353,6 @@ https://list.iptvcat.com/my_list/s/4cf4c3eeb31f346ed4924fe2a4eda095.m3u8
 https://list.iptvcat.com/my_list/s/1b6dded3944ab5f4fa11e1401fe6b9be.m3u8
 #EXTINF:-1 tvg-chno="852" tvg-id="Film4.uk" status="blocked" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/film-4-uk.png",Film4 (alternative stream)
 https://list.iptvcat.com/my_list/s/6df24f2b583b70501d240dc153c3c01e.m3u8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kanal-d-tr.png" group-title="TÜRKIYE",Kanal D
 https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0c8iZq8.png" group-title="TÜRKIYE",Kanal D 2
@@ -8632,99 +8502,6 @@ https://live.koryocdn.org/mansudae/index.m3u8
 http://122.202.129.136:1935/live/ch4/playlist.m3u8
 #EXTINF:-1 tvg-id="KCS" tvg-name="KCS" tvg-logo="https://i.imgur.com/HvFpGeH.png" group-title="🇰🇵 Coreia do Norte",Coreia Esportes (KCS)
 http://122.202.129.136:1935/live/ch3/playlist.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.BR277" tvg-name="Foz do Iguaçu - BR277" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/br277-5a5e6199dd931-5b04548e405cd.jpg",Foz do Iguaçu - BR277
-https://video02.logicahost.com.br/portaldacidade/fozsentidopontedaamizade.stream/chunklist_w781220348.m3u8
-#EXTINF:-1 group-title="Reality Show's Live" tvg-id="RTLTVI.be" tvg-name="RTL-TVI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/RTL_TVI.svg/200px-RTL_TVI.svg.png",RTL-TVI (1080p)
-https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
-#EXTINF:-1 group-title="Reality Show's Live" tvg-id="RAITRE" tvg-name="IT: Rai 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/330px-Rai_3_-_Logo_2016.svg.png",IT: Rai 3
-https://dumdumbullet.com/1011454237/bHg8wYxrId/79992114901
-#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE2.fr" tvg-name="France 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/France_2.svg/200px-France_2.svg.png",FRANCE 2
-http://69.64.57.208/france2/playlist.m3u8
-#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE3.fr" tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/France_3.svg/200px-France_3.svg.png",FRANCE 3
-http://69.64.57.208/france5/playlist.m3u8
-#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE4.fr" tvg-name="France 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/France_4.svg/200px-France_4.svg.png",FRANCE 4
-http://cord-cutter.net:8080/live/j3McKd/673709/160299.m3u8
-#EXTINF:-1 group-title="Reality Show's Live" tvg-id="FRANCE5.fr" tvg-name="France 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/France_5.svg/200px-France_5.svg.png",FRANCE 5
-http://cord-cutter.net:8080/live/j3McKd/673709/160300.m3u8
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.SP" tvg-name="COORD HELICOPTEROS SP" tvg-logo="https://i.imgur.com/vH9XqXW.png",ESCUTA FREQUENCIA COORDENAÇÃO HELICOPTEROS - SP
-https://ssl1.transmissaodigital.com:20101/HELI127.35RCB
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.MARTE" tvg-name="ATIS CAMPO DE MARTE" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA ATIS DE CAMPO DE MARTE
-https://ssl1.transmissaodigital.com:20102/127.725ATISMARTERCB
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.MARTE.SOLO" tvg-name="SOLO CAMPO DE MARTE" tvg-logo="https://i.imgur.com/vH9XqXW.png",ESCUTA AÉREA DO SOLO DO CAMPO DE MARTE - 121.6
-https://ssl1.transmissaodigital.com:20104/121.6SOLOMARTERCB
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.MARTE.TORRE" tvg-name="TORRE CAMPO DE MARTE" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA TORRE DO CAMPO DE MARTE
-https://ssl1.transmissaodigital.com:20106/TORREMARTE133.35RCBRCB
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.CGH" tvg-name="ATIS CONGONHAS" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA AÉREA ATIS AEROPORTO CONGONHAS
-https://ssl1.transmissaodigital.com:20103/127.65ATISCGHRCB
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.GRU.ATIS" tvg-name="ATIS GUARULHOS" tvg-logo="https://i.imgur.com/r62z69K.png",ESCUTA ATIS AEROPORTO GUARULHOS
-https://ssl1.transmissaodigital.com:20102/127.75ATISGRURCB
-#EXTINF:-1 group-title="ESCUTA AÉREA" tvg-id="AERO.GRU.TORRE" tvg-name="TORRE GUARULHOS" tvg-logo="https://i.imgur.com/vH9XqXW.png",ESCUTA TORRE GUARULHOS
-https://ssl1.transmissaodigital.com:20105/TORREGRU135.2RCBFONIAEXCLUSIVARADIOCOMBRASIL
-#EXTINF:-1 group-title="CAMERA AO VIVO",MOSAICO TV ALEMANHA
-http://80.61.63.103:81/cam_1.cgi
-#EXTINF:-1 group-title="" tvg-chno="5",Canale 5 - VPN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=
-https://live03-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/manifest.mpd
-#EXTINF:-1 group-title="" tvg-chno="6",Italia 1 - VPN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=
-https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest.mpd
-#EXTINF:-1 group-title="Reality Show'S Live"  tvg-logo="https://it.wikipedia.org/wiki/File:Grande_Fratello_VIP.png",GRANDE FRATELLO COM VPN1 - BACKUP
-#EXTVLCOPT:http-user-agent=Firefox
-https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b7)/manifest.mpd
-#EXTINF:-1 group-title="Reality Show'S Live"  tvg-logo="https://it.wikipedia.org/wiki/File:Grande_Fratello_VIP.png",GRANDE FRATELLO COM VPN2 - BACKUP
-#EXTVLCOPT:http-user-agent=Firefox
-https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b8)/manifest.mpd
-#EXTINF:-1 group-title="Reality Show'S Live"  tvg-logo="https://it.wikipedia.org/wiki/File:Grande_Fratello_VIP.png6",GRANDE FRATELLO COM VPN3 - BACKUP
-#EXTVLCOPT:http-user-agent=Firefox
-https://live3.msf.cdn.mediaset.net/content/dash_d0_clr_vos/live/channel(b9)/manifest.mpd
-#EXTINF:-1 tvg-id="Las Estrellas" tvg-name="Las Estrellas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png" group-title="Reality Show's Live", LAS ESTRELLAS
-https://channel01.akamaized.net/hls/live/2022749/event01/index.m3u8
-#EXTINF:-1 tvg-id="Senato Web TV 1" tvg-name="Senato Web TV 1" tvg-logo="https://webtv.senato.it/application/xmanager/projects/leg18/img/webtv/logo_senatoTV.jpg" group-title="ITALIA",Senado Italiano - CAMERA 1
-https://senato-live.morescreens.com/SENATO_1_001/1080p/chunklist.m3u8
-#EXTINF:-1 tvg-id="Senato Web TV 1" tvg-name="Senato Web TV 1" tvg-logo="https://www.radioradicale.it/sites/www.radioradicale.it/files/testata-radio-radicale-500-tiny.png" group-title="ITALIA",Camara dos Deputados - ITALIA
-https://video-ar.radioradicale.it/diretta/camera2/chunklist_w454478514.m3u8
-#EXTINF:-1 tvg-id="AuroraArte.it" status="online" tvg-logo="https://www.auroraarte.it/wp-content/uploads/2023/11/AURORA-ARTE-brand.png",Aurora Arte (480p)
-https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/02/552643_17055be3b957d2/dashrcclean/hd_no_mpl.mpd
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/02/556084_1706a5704b289c/dashrcclean/hd_no_mpl.mpd
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/02/557323_17079b72ce789c/dashrcclean/hd_no_mpl.mpd
-10 feb 2020 | Canale 5 Decima puntata
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/02/548042_17031af80a57d2/dashrcclean/hd_no_mpl.mpd
-Quattordicesima puntata
-24 feb 2020 | Canale 5
-Sedicesima puntata
-11 mar 2020 | Canale 5
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/03/567703_170cc2dd2e989c/dashrcclean/hd_no_mpl.mpd
-Diciassettesima puntata
-18 mar 2020 | Canale 5
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/03/571604_170f02fcc20965/dashrcclean/hd_no_mpl.mpd
-Diciannovesima puntata
-1 apr 2020 | Canale 5
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/04/579412_1713812c73b7d2/dashrcclean/hd_no_mpl.mpd
-La Finale 8 apr 2020 | Canale 5
-https://vod05.msf.cdn.mediaset.net/farmunica/2020/04/584486_1715f06b3bea2f/dashrcclean/hd_no_mpl.mpd
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.BR277" tvg-name="Foz do Iguaçu - BR277" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/br277-5a5e6199dd931-5b04548e405cd.jpg",BR - 277 - Foz do Iguaçu (Sentido Ponte)
-https://video02.logicahost.com.br/portaldacidade/fozsentidopontedaamizade.stream/chunklist_w781220348.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.PONTE.BR" tvg-name="Ponte da Amizade - Brasil" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/ponte-amizade-5a5e05cf0ee38-5b04561a42b70.jpg",Ponte da Amizade - Foz (Sentido Brasil)
-https://video02.logicahost.com.br/portaldacidade/fozaduanapontedaamizade.stream/chunklist_w1164603525.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.FOZ.PONTE.PY" tvg-name="Ponte da Amizade - Paraguai" tvg-logo="https://static.portaldacidade.com/unsafe/1280x720/https://s3.amazonaws.com/fozdoiguacu.portaldacidade.com/img/camera/captura-de-tela-de-2018-10-02-16-13-39-5bb3c37f1c08e.png",Ponte da Amizade - Foz (Sentido Paraguai)
-https://video02.logicahost.com.br/portaldacidade/fozpontedaamizadesentidoparaguai.stream/chunklist_w315346688.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.JAMEL" tvg-name="Goiânia - Av Jamel Cecílio" tvg-logo="https://zoevideos.net/public/uploads/thumbnail/live-1034/jamelcecilio-flamboyant.jpeg",GOIÂNIA - Av. Jamel Cecílio
-https://hunq9fz8yk.zoeweb.tv/flamboyant/flamboyant.stream/chunklist.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.MENDANHA" tvg-name="Goiânia - Morro do Mendanha" tvg-logo="https://cdn.zoeflix.com.br/storage/cameras/27a8790f-c496-4e66-aec2-6ad5b4f6f9d8.jpg",GOIÂNIA - Morro do Mendanha
-https://5a7d54e35f9d2.streamlock.net/morromendanha1/morromendanha1.stream/playlist.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.AV85" tvg-name="Goiânia - Av 85" tvg-logo="https://cdn.zoeflix.com.br/storage/cameras/855963b8-222d-4df5-9cc5-1edde67d870f.jpg",GOIÂNIA - Av. 85
-https://hunq9fz8yk.zoeweb.tv/av85/av85.stream/chunklist_w123426081.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.RUA9" tvg-name="Goiânia - Rua 9 Oeste" tvg-logo="https://i.imgur.com/7DfRiz6.png",GOIÂNIA - Rua 9 (Setor Oeste)
-https://hunq9fz8yk.zoeweb.tv/r9oeste/r9oeste.stream/chunklist_w1793116402.m3u8
-#EXTINF:-1 group-title="Cameras Ao Vivo" tvg-id="CAM.GO.RUA9" tvg-name="Goiânia - Rua 9 Oeste" tvg-logo="https://cdn.zoeflix.com.br/storage/cameras/57b7d43e-5fe5-4d9e-a504-d94cc0122ba5.jpg",GOIÂNIA - Rua 9 (Setor Oeste)
-https://5a7d54e35f9d2.streamlock.net/r9oeste/r9oeste.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="146" tvg-name="Perviy Kanal HD" tvg-logo="https://cdn.epg.one/img/983.png" group-title="RUSSIA",Первый канал HD
 https://cdn2.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 tvg-id="rossia1" tvg-name="Rossiya 1 HD" tvg-logo="https://cdn.epg.one/img/984.png" group-title="RUSSIA",Россия 1 HD
