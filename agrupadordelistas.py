@@ -6,7 +6,7 @@ import re
 from datetime import datetime, time
 from zoneinfo import ZoneInfo
 from time import sleep
-from urllib.parse import quote, unquote
+from urllib.parse import quote, unquote, urlsplit
 
 import requests
 
@@ -128,13 +128,18 @@ def normalize_stream_url(url):
 
 
 def is_stream_url(url):
-    if not url or "://" not in url:
+    if not url or any(char.isspace() for char in url):
         return False
-    if url.strip().lower() in PLACEHOLDER_URLS:
+    cleaned = url.strip()
+    if cleaned.lower() in PLACEHOLDER_URLS:
         return False
-    if url.lower().startswith("error"):
+    if cleaned.lower().startswith("error"):
         return False
-    return True
+    try:
+        parsed = urlsplit(cleaned)
+    except ValueError:
+        return False
+    return parsed.scheme in ("http", "https") and bool(parsed.hostname)
 
 
 def fetch_text(url, retries=2):
@@ -199,9 +204,9 @@ def parse_m3u(text):
                 url = nxt
                 j += 1
                 break
-        if url and not is_stream_url(url):
-            url = None
         url = normalize_stream_url(url)
+        if not is_stream_url(url):
+            url = None
         if url:
             if "," in line:
                 name = line.split(",")[-1].strip()
