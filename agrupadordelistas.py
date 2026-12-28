@@ -148,11 +148,13 @@ def fetch_text(url, retries=2):
             )
             if response.status_code == 200:
                 return response.text
-            if response.status_code in (429, 502, 503) and attempt < retries:
-                print(f"  HTTP {response.status_code}, nova tentativa em 10s")
-                sleep(10)
+            if response.status_code in (429, 500, 502, 503, 504) and attempt < retries:
+                print(f"  HTTP {response.status_code}, nova tentativa em 5s")
+                sleep(5)
                 continue
             print(f"  Erro HTTP {response.status_code}: {url}")
+            if 400 <= response.status_code < 500 and response.status_code != 429:
+                return None
         except requests.exceptions.RequestException as e:
             print(f"  Falha ao acessar {url}: {e}")
             if attempt < retries:
@@ -241,11 +243,14 @@ def cache_path(url):
     return os.path.join(CACHE_DIR, f"{digest}.m3u.gz")
 
 
+def format_header(epg_urls):
+    if not epg_urls:
+        return "#EXTM3U"
+    return f'#EXTM3U url-tvg="{epg_urls[0]}" x-tvg-url="{",".join(epg_urls)}"'
+
+
 def render_playlist(entries, epg_urls):
-    lines = ["#EXTM3U"]
-    if epg_urls:
-        attrs = " ".join(f'url-tvg="{epg_url}"' for epg_url in epg_urls)
-        lines[0] = f"#EXTM3U {attrs}"
+    lines = [format_header(epg_urls)]
     for entry in entries:
         lines.append(entry["extinf"])
         lines.extend(entry["extras"])
@@ -400,8 +405,11 @@ def source_candidates(url):
     return candidates
 
 
-def fetch_source(url, downloaded):
-    empty_result = None
+def fetch_source(url):
+    # O controle de arquivos ja baixados vale apenas para esta fonte,
+    # para que uma fonte (ou fallback) nao impeça outra de coletar os seus arquivos.
+    downloaded = set()
+    saw_valid = False
     for index, candidate in enumerate(source_candidates(url)):
         if candidate != normalize_source_url(url):
             print(f"  Tentando alternativa: {candidate}")
@@ -409,26 +417,19 @@ def fetch_source(url, downloaded):
         if text is None:
             continue
         entries, epg_urls, valid = parse_payload(candidate, text, downloaded)
+        saw_valid = saw_valid or valid
         if entries:
-            return entries, epg_urls, True, index == 0
-        if valid and empty_result is None:
-            empty_result = (entries, epg_urls, index == 0)
-    if empty_result is not None:
-        return empty_result[0], empty_result[1], True, empty_result[2]
-    return [], [], False, False
+            return entries, epg_urls, True
+    return [], [], saw_valid
 
 
-def collect_source(url, downloaded, allow_network=True):
+def collect_source(url, allow_network=True):
     if allow_network:
-        entries, epg_urls, ok, primary_ok = fetch_source(url, downloaded)
-        if ok and entries:
-            cached = load_cache(url)
-            if cached is not None and not primary_ok and len(cached[0]) > len(entries):
-                print(f"  Alternativa com menos canais que o cache ({len(entries)} < {len(cached[0])}), preservando dados anteriores")
-                return cached[0], cached[1]
+        entries, epg_urls, reachable = fetch_source(url)
+        if entries:
             save_cache(url, entries, epg_urls)
             return entries, epg_urls
-        if ok:
+        if reachable:
             print("  Fonte sem canais, preservando dados anteriores")
         else:
             print("  Fonte indisponivel, preservando dados anteriores")
@@ -438,8 +439,8 @@ def collect_source(url, downloaded, allow_network=True):
     if cached is None:
         if not allow_network:
             print("  Sem cache anterior, coletando uma unica vez")
-            entries, epg_urls, ok, _ = fetch_source(url, downloaded)
-            if ok:
+            entries, epg_urls, ok = fetch_source(url)
+            if ok and entries:
                 save_cache(url, entries, epg_urls)
                 return entries, epg_urls
         print("  Sem dados preservados")
@@ -515,6 +516,11 @@ def collect_vod(downloaded):
                 continue
 
             title = doc.get("title") or meta.get("metadata", {}).get("title") or identifier
+            if isinstance(title, list):
+                title = title[0] if title else identifier
+            title = " ".join(str(title).split())
+            if not title:
+                continue
             thumbnail = f"https://archive.org/services/img/{identifier}"
             play_url = f"https://archive.org/download/{identifier}/{quote(video_file['name'])}"
             entries.append({
@@ -543,7 +549,6 @@ def main():
     all_entries = []
     epg_urls = []
     seen_sources = set()
-    downloaded = set()
 
     if os.path.exists(OUTPUT_FILE):
         try:
@@ -560,7 +565,7 @@ def main():
             return
         seen_sources.add(key)
         print(f"Processando: {url}")
-        entries, found_epg = collect_source(url, downloaded, allow_network=allow_network)
+        entries, found_epg = collect_source(url, allow_network=allow_network)
         all_entries.extend(entries)
         epg_urls.extend(found_epg)
 
@@ -580,7 +585,7 @@ def main():
         add_source(item["url"], allow_network=allowed)
 
     print("\n=== D. VOD do Internet Archive ===")
-    vod_entries, vod_epg = collect_vod(downloaded)
+    vod_entries, vod_epg = collect_vod(set())
     all_entries.extend(vod_entries)
     epg_urls.extend(vod_epg)
 
@@ -591,7 +596,7 @@ def main():
     deduped = []
     seen_channels = set()
     for entry in all_entries:
-        key = (entry["name"].lower(), entry["url"])
+        key = entry["url"]
         if key in seen_channels:
             continue
         seen_channels.add(key)
@@ -607,10 +612,7 @@ def main():
         save_manifest()
         return
 
-    header = "#EXTM3U"
-    if unique_epg:
-        attrs = " ".join(f'url-tvg="{url}"' for url in unique_epg)
-        header = f"#EXTM3U {attrs}"
+    header = format_header(unique_epg)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(header + "\n")
