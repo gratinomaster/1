@@ -9102,6 +9102,10 @@ https://streaming.onnethn.com/EUROPA/playlist.m3u8
 http://200.115.120.1:8000/play/ca091/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.ar" tvg-name="Cinecanal" tvg-logo="https://images.open-epg.com/16782277.png" group-title="ARGENTINA",Cinecanal
 http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 tvg-id="FilmAndArts.ar" tvg-name="Film & Arts" tvg-logo="https://fa-media.s3.amazonaws.com/downloads/set_web_logo_picture-/l5mbaxk7qo_fa-logo.png" group-title="ARGENTINA",Film & Arts
+https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
+#EXTINF:-1 tvg-id="CineLatino.ar" tvg-name="Cine Latino" tvg-logo="https://cinelatino.com/wp-content/uploads/sites/2/2025/04/Logo_CL_dark.png" group-title="ARGENTINA",Cine Latino
+https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalOrbe21.ar" tvg-name="Orbe 21" tvg-logo="https://canalorbe21.com/wp-content/uploads/2024/08/Orbe21-ID-2024-logotipo-simbolo-positivo-e1725056726176.png" group-title="ARGENTINA",Orbe 21
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalLuz.ar@SD" tvg-name="Canal Luz" tvg-logo="https://images.open-epg.com/25749.png" group-title="ARGENTINA",Canal Luz
@@ -9161,7 +9165,7 @@ https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-name="Canal 7 Salta" tvg-logo="https://graph.facebook.com/canal7salta.tv/picture?type=large" tvg-id="" group-title="ARGENTINA",Canal 7 Salta
 https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
-#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="El Once TV (Salta)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/elonce-ar.png" group-title="ARGENTINA",El Once TV (Salta)
+#EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-name="Telefe Salta" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F13%2FTelefe_Salta_%25282018%2529.png%2F960px-Telefe_Salta_%25282018%2529.png&output=png&w=440" group-title="ARGENTINA",Telefe Salta (Canal 11)
 https://canal11saltatv.unpocodeawita.workers.dev
 #EXTINF:-1 tvg-name="Canal 7 Santiago del Estero" tvg-logo="https://canal7.tv/wp-content/uploads/2023/06/canal7-logos-02.png" tvg-id="" group-title="ARGENTINA",Canal 7 Santiago del Estero
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
@@ -11135,8 +11139,18 @@ https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16048/p16048_1_202612
 https://streaming-vod.rtp.pt/hls/nas2.share,/h264/512x384/p16170/p16170_1_20261230105118e235t0539.mp4,.urlset/master.m3u8
 #EXTINF:-1 group-title="RTP",EUA podem voltar a atacar Cuba
 https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTEUACuba_3012ww_482642.mp4
-#EXTINF:-1 group-title="RTP",Londres e Paris criticam ataque dos EUA a Cuba
-https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wLondresParis24h_3012ww_482630.mp4
+#EXTINF:-1 group-title="RTP",Duplicou venda de medicamentos injetáveis para perda de peso
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTCanetas2_3012ww_482647.mp4
+#EXTINF:-1 group-title="RTP",Mundo prepara-se para receber 2027
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTPreparaAno_3012ww_482653.mp4
+#EXTINF:-1 group-title="RTP",Senhorio de idoso denunciou contrato com quase 90 anos
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/widososTj_3012ww_482668.mp4
+#EXTINF:-1 group-title="RTP",Passe verde mantém-se nos 20 euros em 2027
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wPrcosTranspTj_3012ww_482676.mp4
+#EXTINF:-1 group-title="RTP",Hotéis do Porto a 85% na passagem do ano
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTHoteisPorto_3012ww_482652.mp4
+#EXTINF:-1 group-title="RTP",Jovem pianista premiado
+https://cdn-ondemand.rtp.pt/nas2.share/informacao/2026/wJTJovem_3012ww_482656.mp4
 #EXTINF:-1 group-title="YT",BIG BROTHER
 https://www.youtube.com/results?search_query=big+brother&sp=EgJAAQ%253D%253D
 #EXTINF:-1 group-title="YT",A FAZENDA
